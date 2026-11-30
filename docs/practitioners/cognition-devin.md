@@ -1,6 +1,6 @@
 # Cognition Devin
 
-*Refreshed 2026-11-23*
+*Refreshed 2026-11-30*
 
 ## What they do
 
@@ -21,6 +21,7 @@ Figures below are the ones already written down in this repo. Several are vendor
 - On November 11, 2026, Cognition said the best engineering teams use cloud agents to build, test, and verify end to end, and pointed at Basis, whose agents cut 20-hour accounting tasks to 30 minutes.
 - Devin Apps, announced November 13, 2026, are private, shareable web applications that run on Devin's cloud computer, for internal tools, preview deployments, and extensions to Devin. Walden Yan says they use memory-snapshotting VMs, so a pull-request preview is not limited to the frontend and internal apps are "secure by design."
 - On November 17, 2026, Cognition introduced Devin Bots. A Devin Bot leads a team of agents, from writing firmware to merging thousands of pull requests a week. A November 20 post says Grant Sanderson set up a Devin Bot for Manim, 3Blue1Brown's animation library (96.6k stars, 7,936 forks, 250,000 downloads a month). Scott Wu's framing is that going from an agent doing 98% of the work to 99% is an enormous difference. Ryan Carson says that at Untangle the team shares Bots, they own parts of the app and the engineering process, and "everyone talks to the same Bots."
+- On November 24, 2026, Cognition introduced SWE-2.1, its latest coding model. Like its predecessor, it was trained with pure reinforcement learning on Kimi K3. Cognition reports large gains over SWE-2 across benchmarks. It is free for Devin Pro, Max, and Teams for two weeks. On November 25, Org Charts is one canvas for all Devin Bots, with progress across outcomes and goals and a view of what needs attention. It is live in Devin Bots. Walden Yan wrote, "I guess my bots have reports now."
 
 ## Patterns shown
 
@@ -57,3 +58,6 @@ Figures below are the ones already written down in this repo. Several are vendor
 - [Manim, 2026-11-20](https://x.com/cognition/status/2123813355538239878)
 - [Scott Wu, 2026-11-17](https://x.com/ScottWu46/status/2122776629995049377)
 - [Ryan Carson, 2026-11-21](https://x.com/ryancarson/status/2124174540204880154)
+- [SWE-2.1, 2026-11-24](https://x.com/cognition/status/2125305349414523061)
+- [Org Charts, 2026-11-25](https://x.com/cognition/status/2125659035231780966)
+- [Walden Yan on bot reports, 2026-11-24](https://x.com/walden_yan/status/2125358661153497242)

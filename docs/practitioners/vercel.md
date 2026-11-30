@@ -1,6 +1,6 @@
 # Vercel
 
-*Refreshed 2026-11-23*
+*Refreshed 2026-11-30*
 
 ## What they do
 
@@ -19,6 +19,8 @@ Vercel Security Review is source-code-aware security review combined with knowle
 On November 14, 2026, Guillermo Rauch described the ship path as the agent writing feature-gated code, verification gates on push (proof checking and security audits), and the agent watching metrics, through `vercel flags`, `vercel metrics`, and `vercel deploy`. The same day, Malte Ubl's post on long-lived static credentials says API keys and database passwords that get reused, often with no expiration, leak into repos and chats, get stolen, or get revealed by prompt injection. Vendors that do not support OIDC from Vercel and still use long-lived secrets get a "Not secure" label on their Marketplace listing by November 30, 2026. Vendors that do not offer secure auth are delisted in January 2027. His summary of the Cursor incident is that static credentials leaked through stolen LLM transcripts.
 
 On November 20, 2026, Malte Ubl merged per-harness tool mappings into the Vercel Board skill. Each mapping translates that harness's tools for talking to other agents into the matching Board commands, so a model trained on its own tools can use the cloud board. He says the mappings cover the common harnesses.
+
+On November 23, 2026, a Vercel video with Malte Ubl and Andrew Qu says, in the description, that Malte made Vercel's CI 99.6% faster that week and that the change had not yet landed. Chapters include 54 pull requests to optimize Next.js, 100 subagents on Vercel Sandbox, landing the pull requests and donating tokens, and whether agents still need an @-mention. The chapters also cover device-bound cookies (DBSC) and DPoP for CLIs, and threat models for agents and CLIs ([video](https://www.youtube.com/watch?v=DPqWxjibwuY)).
 
 Separately, the README records Vercel coding agents running in ephemeral Firecracker microVMs as a probe fleet for agent-experience tracking.
 
@@ -43,6 +45,9 @@ Other October 2026 posts in X insights, not used as the primary source for this 
 | millions / day | MicroVMs, same post | Same |
 | 2026-11-30 | "Not secure" on Marketplace listings that lack OIDC and still use long-lived secrets | [Credentials post](https://vercel.com/blog/death-to-long-lived-static-credentials) |
 | January 2027 | Vendors without secure auth are delisted | Same |
+| 99.6% | Faster Vercel CI that week, as the description states it; not yet landed | [2026-11-23 video](https://www.youtube.com/watch?v=DPqWxjibwuY) |
+| 100 | Subagents on Vercel Sandbox, a chapter title | Same |
+| 54 | Pull requests to optimize Next.js, a chapter title | Same |
 
 ## Sources
 
@@ -55,3 +60,4 @@ Other October 2026 posts in X insights, not used as the primary source for this 
 - [Death to long-lived static credentials](https://vercel.com/blog/death-to-long-lived-static-credentials)
 - [Static credentials, 2026-11-14](https://x.com/cramforce/status/2121646284612501738)
 - [Per-harness tool mappings, 2026-11-20](https://x.com/cramforce/status/2123926740842213768)
+- [Should Agents Get Their Own Message Board?](https://www.youtube.com/watch?v=DPqWxjibwuY) (2026-11-23)

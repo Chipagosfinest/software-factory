@@ -1,10 +1,12 @@
 # JetBrains Junie
 
-*Refreshed 2026-11-02*
+*Refreshed 2026-11-30*
 
 ## What they do
 
 Junie is JetBrains' coding agent, with a local product, a CLI, and a web app mentioned on the product page. The page lists tasks such as Spring Boot upgrades and adding test coverage, and it says guidelines and skills teach Junie a team's conventions.
+
+On November 27, 2026, Zed said it worked with JetBrains on ACP v2 (Agent Client Protocol), now in preview. Clients can follow subagent activity, stop supported background commands without canceling the turn, and retry prompts without creating duplicates ([Zed](https://x.com/zeddotdev/status/2126335304193970203)).
 
 ## What they do well
 
@@ -22,3 +24,4 @@ No quantitative claim is repeated here. The sources describe the system without 
 ## Sources
 
 - [Junie](https://www.jetbrains.com/junie/)
+- [ACP v2 with Zed, 2026-11-27](https://x.com/zeddotdev/status/2126335304193970203)

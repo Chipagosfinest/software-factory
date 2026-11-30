@@ -1,6 +1,6 @@
 # Practitioners
 
-*Refreshed 2026-11-23*
+*Refreshed 2026-11-30*
 
 Parent hub for teams and products that show the patterns in production or in a public system. Each profile uses the same template: what they do, what they do well (cited), patterns shown, key numbers, sources.
 
@@ -34,10 +34,10 @@ Parent hub for teams and products that show the patterns in production or in a p
 ## Coding-agent vendors (30)
 
 - [OpenAI Codex](./openai-codex.md) — harness-built product and Symphony
-- [Cognition Devin](./cognition-devin.md) — cloud autonomous engineer; a Devin Bot leads a team of agents
-- [LangChain Deep Agents](./langchain-deep-agents.md) — harness-only benchmark gain; LangSmith shows the cost of each merged pull request
-- [Anthropic Claude Code](./anthropic-claude-code.md) — terminal agent and skills
-- [Amp](./amp.md) — agent closes the loop with the people who hit a bug
+- [Cognition Devin](./cognition-devin.md) — cloud autonomous engineer; SWE-2.1 and an Org Charts canvas for Devin Bots
+- [LangChain Deep Agents](./langchain-deep-agents.md) — harness-only benchmark gain; one GTM agent with 47 graphs
+- [Anthropic Claude Code](./anthropic-claude-code.md) — terminal agent and skills; Claude Ship in beta for Team and Enterprise
+- [Amp](./amp.md) — agent closes the loop with the people who hit a bug; Amp Box is one computer and a SQLite file
 - [Replit Agent Habitat](./replit-agent-habitat.md) — contained space for unpredictable agents
 - [Sentry Seer](./sentry-seer.md) — production errors to a fix pull request; Seer keeps watching a GitHub pull request until checks pass
 - [Factory.ai](./factory-ai.md) — Droids, Missions, and chained automations; NVIDIA ran it air-gapped
@@ -47,11 +47,11 @@ Parent hub for teams and products that show the patterns in production or in a p
 - [Augment Code](./augment-code.md) — context engine beside coding agents
 - [Sourcegraph](./sourcegraph.md) — code search and agentic batch changes
 - [Windsurf](./windsurf.md) — docs host now presents Devin Desktop; Cascade marked legacy
-- [Linear agents](./linear-agents.md) — issue assignment starts the agent
+- [Linear agents](./linear-agents.md) — issue assignment starts the agent; feedback to triage starts a cloud agent
 - [Kiro](./kiro.md) — specs (requirements, design, tasks) and hooks
-- [Warp](./warp.md) — terminal-native agent, local or cloud
-- [Zed](./zed.md) — ACP for external agents
-- [JetBrains Junie](./jetbrains-junie.md) — IDE agent; test coverage is a documented task
+- [Warp](./warp.md) — terminal-native agent; Warp Learn and a shared setup with human gates
+- [Zed](./zed.md) — ACP for external agents; ACP v2 in preview with JetBrains
+- [JetBrains Junie](./jetbrains-junie.md) — IDE agent; ACP v2 in preview with Zed
 - [Tabnine](./tabnine.md) — agent, chat, CLI, context engine
 - [Harness AI](./harness-ai.md) — delivery agents on pipelines
 - [Mistral Devstral](./mistral-devstral.md) — Apache 2.0 agentic coding model
@@ -80,7 +80,7 @@ Parent hub for teams and products that show the patterns in production or in a p
 
 ## Infra and sandboxes (9)
 
-- [Vercel](./vercel.md) — agentic CI on fast microVM infrastructure
+- [Vercel](./vercel.md) — agentic CI; described as 99.6% faster that week, not yet landed
 - [Modal](./modal.md) — sandboxes and snapshots
 - [E2B](./e2b.md) — sandboxes; homepage shows Firecracker microVMs
 - [Daytona](./daytona.md) — sandboxes, snapshots, warm pools
@@ -93,7 +93,7 @@ Parent hub for teams and products that show the patterns in production or in a p
 ## Review and verification (5)
 
 - [CodeRabbit](./coderabbit.md) — pull-request review, CLI, and IDE
-- [Greptile](./greptile.md) — review on a code graph
+- [Greptile](./greptile.md) — review on a code graph; TREX runs the app from frontend to database
 - [Graphite](./graphite.md) — stacked PRs, merge queue, AI reviews
 - [Qodo](./qodo.md) — git review and on-prem governance
 - [SWE-bench](./swe-bench.md) — public coding-agent benchmark and leaderboards

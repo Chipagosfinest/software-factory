@@ -1,6 +1,6 @@
 # LangChain Deep Agents
 
-*Refreshed 2026-11-23*
+*Refreshed 2026-11-30*
 
 ## What they do
 
@@ -18,6 +18,7 @@ The harness note separates two words. Context engineering is getting the right i
 - On November 5 and 6, 2026, Harrison Chase said most agents LangChain builds internally use async subagents in a meaningful way, and that Deep Agents now ships them so the agent keeps talking to the user while subagents work in the background. The same week, a test of seven browser-use toolsets in Managed Deep Agents picked Stagehand.
 - On November 14, 2026, with Actively AI, he wrote that a goal should be scoped around the work a person can give feedback on. Actively moved from one agent per sales account to "motions" on Deep Agents, one job such as outbound, so similar tasks are reviewed together and a correction transfers.
 - On November 20, 2026, he said LangSmith's Tool Gateway handles auth for every agent tool call, and LangSmith for coding agents shows what each merged pull request cost. The same post mentions trace access controls for sensitive data. He also wrote that most agent runs are not triggered by humans, and that he expects that to continue.
+- On November 24, 2026, the description of a LangChain video says Danny Lambert, who leads GTM engineering, with Julia Schottenstein, built a GTM agent on Deep Agents. It started by drafting personalized emails for inbound leads and is now one central agent with 47 graphs that half the company uses weekly. Requests are routed by role before they reach the harness. LangSmith Engine found a change that made contact enrichment about 40% cheaper. The agent drives about 46 meetings a week at $170 per meeting. Drafted replies go out in under three minutes, against five and a half hours by a rep. Two videos the day before, also from the descriptions: Managed Deep Agents sets access control by the channel the agent is called from, so personal memories and credentials in a Slack direct message stay out of shared channels, and a missing on-behalf-of token pauses for a person to authenticate. Content Studio, the Slack design agent, is open source, with 3,000+ assets. Graphics are HTML pages and videos are animation timelines, so the work stays editable. It runs on Deep Agents with Managed Deep Agents on LangSmith, and a sandbox per Slack thread.
 
 ## Patterns shown
 
@@ -34,6 +35,11 @@ The harness note separates two words. Context engineering is getting the right i
 | 53.9% | Extra-high reasoning everywhere, same model | LangChain harness note |
 | 85% | Context fill that triggers summarization | Deep Agents note; key numbers |
 | 10% | Keep-recent threshold recorded in the index | Prior index key numbers |
+| 47 | Graphs on one GTM agent; half the company uses it weekly | [2026-11-24 video](https://www.youtube.com/watch?v=ID6SE3eY3PY) |
+| about 46 / week | Meetings that agent drives, at $170 per meeting | Same |
+| about 40% | Cheaper contact enrichment after a LangSmith Engine change | Same |
+| under 3 minutes | Drafted replies, against five and a half hours by a rep | Same |
+| 3,000+ | Assets in Content Studio, now open source | [2026-11-23 video](https://www.youtube.com/watch?v=emId9_O2sU8) |
 
 ## Sources
 
@@ -49,3 +55,6 @@ The harness note separates two words. Context engineering is getting the right i
 - [Feedback scopes the goal, 2026-11-14](https://x.com/hwchase17/status/2121636034303905911)
 - [LangSmith for coding agents, 2026-11-20](https://x.com/hwchase17/status/2123802088547250358)
 - [Most runs are not human-triggered, 2026-11-20](https://x.com/hwchase17/status/2123853805276348782)
+- [Inside LangChain's GTM agent](https://www.youtube.com/watch?v=ID6SE3eY3PY) (2026-11-24)
+- [Who's Your Agent Acting For?](https://www.youtube.com/watch?v=fMA3UavzbLo) (2026-11-23)
+- [We Open Sourced Our Design Brain](https://www.youtube.com/watch?v=emId9_O2sU8) (2026-11-23)

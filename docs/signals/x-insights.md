@@ -1,12 +1,70 @@
 # X Insights
 
-*Refreshed 2026-11-23*
+*Refreshed 2026-11-30*
 
 Running log of insights those teams publish on X. Newer collection runs are prepended above older ones.
 
 ## Research Method
 
-First-party posts from team accounts, November 17 – November 23, 2026. Reposts from unverified accounts are excluded. Each entry records the handle, date, post, a short reading of the claim, and the closest topic already in this repo.
+First-party posts from team accounts, November 24 – November 30, 2026. Reposts from unverified accounts are excluded. Each entry records the handle, date, post, a short reading of the claim, and the closest topic already in this repo. The November 23 Claude Ship post is included because it was not in the previous collection.
+
+## 2026-11-30
+
+### @bcherny (Boris Cherny, Claude Code) — 2026-11-23
+
+[Post](https://x.com/bcherny/status/2124961485801836573)
+
+Boris Cherny says that a year ago the team launched Opus 4.5, "the first model to write 100% of my code." Shipping pull requests has not caught up, so Claude Ship is launching in beta for Team and Enterprise. He says he uses it all day every day and cannot imagine shipping without it.
+
+**Related:** [Anthropic Claude Code](../practitioners/anthropic-claude-code.md), [Verification](../patterns/verification/README.md), [Background Agents](../patterns/background-agents/README.md)
+
+### @cognition (Cognition) — 2026-11-24
+
+[SWE-2.1](https://x.com/cognition/status/2125305349414523061), [Org Charts, 2026-11-25](https://x.com/cognition/status/2125659035231780966), and [Walden Yan](https://x.com/walden_yan/status/2125358661153497242)
+
+Cognition introduces SWE-2.1, its latest coding model. Like its predecessor, it was trained with pure reinforcement learning on Kimi K3. Cognition reports large gains over SWE-2 across benchmarks, and it is free for Devin Pro, Max, and Teams for two weeks. The next day, Org Charts is one canvas for all Devin Bots: progress across outcomes and goals, and what needs attention. It is live in Devin Bots. Walden Yan wrote, the same day as SWE-2.1, "I guess my bots have reports now."
+
+**Related:** [Cognition Devin](../practitioners/cognition-devin.md), [Orchestration](../patterns/orchestration/README.md)
+
+### @BHolmesDev (Ben Holmes, Warp) — 2026-11-25
+
+[Warp Learn](https://x.com/BHolmesDev/status/2125712465015304358) and [shared setup](https://x.com/BHolmesDev/status/2125590337888608532)
+
+Warp Learn is a free hands-on course on building a software factory, from fundamentals and a first automation up to a full factory with specs, verification, and risk assessment. The same day, Holmes writes that a software factory needs a shared setup both agents and the engineering team can access, moving from local setups to a centralized system in the cloud or on one's own compute. Humans and agents should be able to configure the agent's runtime environment, its access levels, and the pipeline of steps it follows. That pipeline includes points that require a person. The post shows Warp's pipeline with those human gates.
+
+**Related:** [Warp](../practitioners/warp.md), [Verification](../patterns/verification/README.md), [Governance and Safety](../patterns/governance-safety/README.md)
+
+### @AmpCode (Amp) — 2026-11-25
+
+[Post](https://x.com/AmpCode/status/2125620530456023380)
+
+Amp describes Amp Box as "No admin panel, no cloud database: just one computer with a SQLite file, a web server, and an agent. That's an Amp Box." The post quotes @thorstenball, "the agent runs in production. And it's marvelous," and @sqs, "everything we learned about having cattle, not pets… It feels so wrong."
+
+**Related:** [Amp](../practitioners/amp.md), [Background Agents](../patterns/background-agents/README.md), [Sandbox Isolation](../patterns/background-agents/sandbox-isolation.md), [Governance and Safety](../patterns/governance-safety/README.md)
+
+### @zeddotdev (Zed) — 2026-11-27
+
+[Post](https://x.com/zeddotdev/status/2126335304193970203)
+
+Zed worked with JetBrains on ACP v2 (Agent Client Protocol), now in preview. Clients can follow subagent activity, stop supported background commands without canceling the turn, and retry prompts without creating duplicates.
+
+**Related:** [Zed](../practitioners/zed.md), [JetBrains Junie](../practitioners/jetbrains-junie.md), [Orchestration](../patterns/orchestration/README.md)
+
+### @karrisaarinen (Karri Saarinen, Linear) — 2026-11-25
+
+[In-app feedback](https://x.com/karrisaarinen/status/2125633167545745591) and [production, 2026-11-30](https://x.com/karrisaarinen/status/2127266538051055896)
+
+An in-app feedback function sends feedback to Linear triage. Linear triages it and starts a cloud coding agent, and Saarinen reviews the work later. On November 30 he writes that a decision made Friday showed up about 20 minutes later in production code. He calls it an accidental software factory for a personal email app: send to Linear triage, and Linear triages and builds. He says he is merging about 15 pull requests a week, "10x."
+
+**Related:** [Linear agents](../practitioners/linear-agents.md), [Background Agents](../patterns/background-agents/README.md)
+
+### @greptile (Greptile) — 2026-11-30
+
+[Post](https://x.com/greptile/status/2127440017949917598)
+
+Cloud Environments in Greptile: TREX is the part of Greptile that runs a pull request to catch bugs that appear at runtime. Previously it could spin up only simple setups. It can now run the whole app from frontend to database and set that up end to end.
+
+**Related:** [Greptile](../practitioners/greptile.md), [Verification](../patterns/verification/README.md)
 
 ## 2026-11-23
 
@@ -404,7 +462,7 @@ Handles to read for first-party posts. **Top signal** is the shorter list for a 
 
 ### Already in the October–November 2026 log
 
-[@AnthropicAI](https://x.com/AnthropicAI) (Anthropic) · [@claudeai](https://x.com/claudeai) (Claude) · [@bcherny](https://x.com/bcherny) (Boris Cherny, Claude Code) · [@_catwu](https://x.com/_catwu) (Cat Wu, Claude Code) · [@trq212](https://x.com/trq212) (Claude Code) · [@OpenAIDevs](https://x.com/OpenAIDevs) (OpenAI developers) · [@thsottiaux](https://x.com/thsottiaux) (Thibault Sottiaux, Codex) · [@cursor_ai](https://x.com/cursor_ai) (Cursor) · [@mntruell](https://x.com/mntruell) (Michael Truell, Cursor) · [@leerob](https://x.com/leerob) (Lee Robinson) · [@eric_zakariasson](https://x.com/eric_zakariasson) (Eric Zakariasson, Cursor) · [@cognition](https://x.com/cognition) (Cognition) · [@factory](https://x.com/factory) (Factory) · [@matanSF](https://x.com/matanSF) (Factory) · [@AmpCode](https://x.com/AmpCode) (Amp) · [@sqs](https://x.com/sqs) (Quinn Slack, Sourcegraph) · [@LangChainAI](https://x.com/LangChainAI) (LangChain) · [@hwchase17](https://x.com/hwchase17) (Harrison Chase, LangChain) · [@rauchg](https://x.com/rauchg) (Guillermo Rauch, Vercel) · [@amasad](https://x.com/amasad) (Amjad Masad, Replit) · [@karpathy](https://x.com/karpathy) (Andrej Karpathy) · [@swyx](https://x.com/swyx) (Shawn Wang) · [@simonw](https://x.com/simonw) (Simon Willison) · [@cramforce](https://x.com/cramforce) (Malte Ubl, Vercel) · [@thdxr](https://x.com/thdxr) (Dax Raad, OpenCode/SST) · [@dexhorthy](https://x.com/dexhorthy) (Dex Horthy) · [@tessl_io](https://x.com/tessl_io) (Tessl) · [@coderabbitai](https://x.com/coderabbitai) (CodeRabbit) · [@EnoReyes](https://x.com/EnoReyes) (Eno Reyes, Factory) · [@github](https://x.com/github) (GitHub) · [@addyosmani](https://x.com/addyosmani) (Addy Osmani) · [@warpdotdev](https://x.com/warpdotdev) (Warp) · [@BHolmesDev](https://x.com/BHolmesDev) (Ben Holmes, Warp) · [@0xblacklight](https://x.com/0xblacklight) (HumanLayer) · [@ScottWu46](https://x.com/ScottWu46) (Scott Wu, Cognition) · [@ryancarson](https://x.com/ryancarson) (Ryan Carson) · [@opencode](https://x.com/opencode) (OpenCode)
+[@AnthropicAI](https://x.com/AnthropicAI) (Anthropic) · [@claudeai](https://x.com/claudeai) (Claude) · [@bcherny](https://x.com/bcherny) (Boris Cherny, Claude Code) · [@_catwu](https://x.com/_catwu) (Cat Wu, Claude Code) · [@trq212](https://x.com/trq212) (Claude Code) · [@OpenAIDevs](https://x.com/OpenAIDevs) (OpenAI developers) · [@thsottiaux](https://x.com/thsottiaux) (Thibault Sottiaux, Codex) · [@cursor_ai](https://x.com/cursor_ai) (Cursor) · [@mntruell](https://x.com/mntruell) (Michael Truell, Cursor) · [@leerob](https://x.com/leerob) (Lee Robinson) · [@eric_zakariasson](https://x.com/eric_zakariasson) (Eric Zakariasson, Cursor) · [@cognition](https://x.com/cognition) (Cognition) · [@factory](https://x.com/factory) (Factory) · [@matanSF](https://x.com/matanSF) (Factory) · [@AmpCode](https://x.com/AmpCode) (Amp) · [@sqs](https://x.com/sqs) (Quinn Slack, Sourcegraph) · [@LangChainAI](https://x.com/LangChainAI) (LangChain) · [@hwchase17](https://x.com/hwchase17) (Harrison Chase, LangChain) · [@rauchg](https://x.com/rauchg) (Guillermo Rauch, Vercel) · [@amasad](https://x.com/amasad) (Amjad Masad, Replit) · [@karpathy](https://x.com/karpathy) (Andrej Karpathy) · [@swyx](https://x.com/swyx) (Shawn Wang) · [@simonw](https://x.com/simonw) (Simon Willison) · [@cramforce](https://x.com/cramforce) (Malte Ubl, Vercel) · [@thdxr](https://x.com/thdxr) (Dax Raad, OpenCode/SST) · [@dexhorthy](https://x.com/dexhorthy) (Dex Horthy) · [@tessl_io](https://x.com/tessl_io) (Tessl) · [@coderabbitai](https://x.com/coderabbitai) (CodeRabbit) · [@EnoReyes](https://x.com/EnoReyes) (Eno Reyes, Factory) · [@github](https://x.com/github) (GitHub) · [@addyosmani](https://x.com/addyosmani) (Addy Osmani) · [@warpdotdev](https://x.com/warpdotdev) (Warp) · [@BHolmesDev](https://x.com/BHolmesDev) (Ben Holmes, Warp) · [@0xblacklight](https://x.com/0xblacklight) (HumanLayer) · [@ScottWu46](https://x.com/ScottWu46) (Scott Wu, Cognition) · [@ryancarson](https://x.com/ryancarson) (Ryan Carson) · [@opencode](https://x.com/opencode) (OpenCode) · [@greptile](https://x.com/greptile) (Greptile)
 
 ### Labs and vendors
 

@@ -1,6 +1,6 @@
 # Warp
 
-*Refreshed 2026-11-16*
+*Refreshed 2026-11-30*
 
 ## What they do
 
@@ -19,6 +19,8 @@ The [2 November 2026 talk](https://www.youtube.com/watch?v=PMRlYAB8kkI) describe
 On November 5, 2026, Warp named three review levers: adversarial review before a human looks, end-to-end checks in simulated environments, and a [merge-risk](https://warp.dev/merge-risk) score on every pull request. The post does not argue for merging without human review.
 
 The [November 12, 2026 walkthrough](https://www.youtube.com/watch?v=uPCH2axUpbc) says the same thing about auto-merge. Review runs in a separate context window, findings stay inside the pipeline, and the loop is capped at about three to five rounds, with a way to stop and ask a person. On Warp's own task, adding that loop cost 3x and raised accuracy, so the factory lets the agent skip it when the change looks low risk. The merge-risk checklist is alignment with the request, blast radius and sensitive paths, whether the change was verified, rollback cost, and how an incident would be detected. Computer use runs in a sandbox the team controls, and the recording is what the reviewer sees.
+
+On November 25, 2026, Ben Holmes posted [Warp Learn](https://x.com/BHolmesDev/status/2125712465015304358), a free hands-on course on building a software factory, from fundamentals and a first automation through a full factory with specs, verification, and risk assessment. The same day he wrote that a factory needs a shared setup both agents and the engineering team can access: a centralized system in the cloud or on one's own compute, instead of a local setup. Humans and agents should be able to configure the agent's runtime environment, its access levels, and the pipeline of steps, and that pipeline includes points that require a person. The post shows Warp's pipeline with those gates ([shared setup](https://x.com/BHolmesDev/status/2125590337888608532)).
 
 ## Patterns shown
 
@@ -44,3 +46,5 @@ The [November 12, 2026 walkthrough](https://www.youtube.com/watch?v=uPCH2axUpbc)
 - [Ben Holmes on merge risk, 2026-11-05](https://x.com/BHolmesDev/status/2118411592627052937)
 - [merge-risk skill](https://warp.dev/merge-risk)
 - [How to fix the code review bottleneck](https://www.youtube.com/watch?v=uPCH2axUpbc) (2026-11-12)
+- [Warp Learn, 2026-11-25](https://x.com/BHolmesDev/status/2125712465015304358)
+- [Shared setup with human gates, 2026-11-25](https://x.com/BHolmesDev/status/2125590337888608532)

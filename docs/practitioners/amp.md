@@ -1,6 +1,6 @@
 # Amp
 
-*Refreshed 2026-11-16*
+*Refreshed 2026-11-30*
 
 ## What they do
 
@@ -13,6 +13,8 @@ On October 30, 2026, Amp described a migration that removed a column old pods st
 On November 4, 2026, asked how Amp avoids slop with no PR review, one meeting, and anyone able to push to main, Quinn Slack answered "skin in the game": "We have 21 co-founders at Amp… every single person is a public face," and anyone can challenge a change.
 
 On November 14, 2026, he said skills should be written when the agent struggles, not ahead of time. Ask the agent how it could have done better, because a skill is often not the answer, and ask the agent to eval the skill.
+
+On November 25, 2026, Amp described Amp Box as "No admin panel, no cloud database: just one computer with a SQLite file, a web server, and an agent. That's an Amp Box." The post quotes @thorstenball, "the agent runs in production. And it's marvelous," and @sqs, "everything we learned about having cattle, not pets… It feels so wrong."
 
 ## What they do well
 
@@ -40,3 +42,4 @@ The October 29 post states no throughput, cost, or quality number. The October 3
 - [Mandatory review, 2026-10-30](https://x.com/AmpCode/status/2116243991922671619)
 - [Skin in the game, 2026-11-04](https://x.com/AmpCode/status/2117995287859929166)
 - [Reactive skills, 2026-11-14](https://x.com/sqs/status/2121728182235881656)
+- [Amp Box, 2026-11-25](https://x.com/AmpCode/status/2125620530456023380)

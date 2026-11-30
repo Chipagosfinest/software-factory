@@ -1,12 +1,40 @@
 # YouTube
 
-*Refreshed 2026-11-23*
+*Refreshed 2026-11-30*
 
-Running log of official YouTube channels for teams in [Practitioners](../practitioners/README.md), plus the teaching videos those channels published from 2026-09-03 through 2026-11-23. Newer entries are prepended.
+Running log of official YouTube channels for teams in [Practitioners](../practitioners/README.md), plus the teaching videos those channels published from 2026-09-03 through 2026-11-30. Newer entries are prepended.
 
 ## Research method
 
-Checked 2026-11-23. A channel is listed only when its about page links to the team's own site, or its description names that site. Each video below was opened and attributed with YouTube's oEmbed (`author_url` on the official channel) and a published date from the channel's Atom feed. Takeaways are from the spoken content. The 2026-11-04 Sentry entry uses the livestream description only. Name-only collisions are excluded, including `@sentryai` (a camera company at smartsentry.ai) and tutorial channels that reuse Amp, OpenCode, or Codeium in the handle. Teams with no verified channel are omitted, including Factory, Cognition, Amp, Cline, Aider, OpenHands, Roo Code, Runloop, Tessl, Magic, Tabnine, Mistral, and Paperclip.
+Checked 2026-11-30. A channel is listed only when its about page links to the team's own site, or its description names that site. Each video below was opened and attributed with YouTube's oEmbed (`author_url` on the official channel) and a published date from the channel's Atom feed. Takeaways are from the spoken content, except where noted. The 2026-11-04 Sentry entry uses the livestream description only. The 2026-11-30 entries are summarized from the video description and chapter titles in the official channels' Atom feeds. For the Stripe talk, the chapter title truncated in the feed was confirmed from the talk as dynamic tools. The Sentry channel (priority) published no new videos from 2026-11-23 to 2026-11-30. Name-only collisions are excluded, including `@sentryai` (a camera company at smartsentry.ai) and tutorial channels that reuse Amp, OpenCode, or Codeium in the handle. Teams with no verified channel are omitted, including Factory, Cognition, Amp, Cline, Aider, OpenHands, Roo Code, Runloop, Tessl, Magic, Tabnine, Mistral, and Paperclip.
+
+## 2026-11-30
+
+### Stripe — Making Stripe APIs work for agents
+
+[Video](https://www.youtube.com/watch?v=9ebdbOLm5xs) · 2026-11-25
+
+The description says Stripe's API has more than 500 endpoints, and that handing every one to an agent as an MCP tool did not work. Vincenzo Chianese, an engineer at Stripe, shares what the team learned building mcp.stripe.com. The talk was recorded at the Stripe developer meetup in New York on 2026-10-22. Chapters cover why MCP is not five easy steps, exposing everything, a terminology mismatch, and client tool freezing. The talk names the solution dynamic tools.
+
+**Related:** [Stripe Minions](../practitioners/stripe-minions.md), [Harness engineering](../patterns/harness-engineering/README.md)
+
+### LangChain — Inside LangChain's GTM agent: one agent, 47 use cases
+
+[Inside LangChain's GTM agent](https://www.youtube.com/watch?v=ID6SE3eY3PY) · [Who's Your Agent Acting For?](https://www.youtube.com/watch?v=fMA3UavzbLo) · [We Open Sourced Our Design Brain](https://www.youtube.com/watch?v=emId9_O2sU8) · 2026-11-24
+
+The description says Danny Lambert, who leads GTM engineering, talks with Julia Schottenstein about an agent built on Deep Agents. It started by drafting personalized emails for inbound leads. It is now one central agent with 47 graphs that half the company uses weekly. Requests are routed by role before they reach the harness. LangSmith Engine found a change that made contact enrichment about 40% cheaper. The agent drives about 46 meetings a week at $170 per meeting. Drafted replies go out in under three minutes, against five and a half hours by a rep.
+
+Two videos from 2026-11-23, also from the descriptions: "Who's Your Agent Acting For?" says Managed Deep Agents sets access control by the channel the agent is called from, so personal memories and credentials in a Slack direct message stay out of shared channels, and a missing on-behalf-of token triggers a human-in-the-loop pause to authenticate. "We Open Sourced Our Design Brain" says Content Studio, LangChain's Slack design agent, is now open source, with 3,000+ assets. Graphics are HTML pages and videos are animation timelines, so the work stays editable. It runs on Deep Agents with Managed Deep Agents on LangSmith, and a sandbox per Slack thread.
+
+**Related:** [LangChain Deep Agents](../practitioners/langchain-deep-agents.md), [Memory and knowledge](../patterns/memory-knowledge/README.md), [Governance and safety](../patterns/governance-safety/README.md)
+
+### Vercel — Should Agents Get Their Own Message Board? | PTFW Ep. 2
+
+[Video](https://www.youtube.com/watch?v=DPqWxjibwuY) · 2026-11-23
+
+Malte Ubl and Andrew Qu. The description says Malte made Vercel's CI 99.6% faster that week, and that the change had not yet landed. Chapters include "54 PRs to optimize Next.js," "100 subagents on Vercel Sandbox," "Landing the PRs and donating tokens," and "Do agents still need an @-mention?". They also cover device-bound cookies (DBSC) and DPoP for CLIs, and threat models for agents and CLIs.
+
+**Related:** [Vercel](../practitioners/vercel.md), [Verification](../patterns/verification/README.md), [Governance and safety](../patterns/governance-safety/README.md)
 
 ## 2026-11-23
 
@@ -288,11 +316,11 @@ Handles to open for first-party video. **Top signal** marks a channel with an en
 
 ### Top signal
 
-[@Sentry-monitoring](https://www.youtube.com/@Sentry-monitoring) (Sentry) · [@warpdotdev](https://www.youtube.com/@warpdotdev) (Warp) · [@LangChain](https://www.youtube.com/@LangChain) (LangChain) · [@OpenAI](https://www.youtube.com/@OpenAI) (OpenAI) · [@Sourcegraph](https://www.youtube.com/@Sourcegraph) (Sourcegraph) · [@QodoAI](https://www.youtube.com/@QodoAI) (Qodo) · [@GitHub](https://www.youtube.com/@GitHub) (GitHub) · [@replit](https://www.youtube.com/@replit) (Replit) · [@cursor_ai](https://www.youtube.com/@cursor_ai) (Cursor) · [@StripeDev](https://www.youtube.com/@StripeDev) (Stripe Developers)
+[@Sentry-monitoring](https://www.youtube.com/@Sentry-monitoring) (Sentry) · [@warpdotdev](https://www.youtube.com/@warpdotdev) (Warp) · [@LangChain](https://www.youtube.com/@LangChain) (LangChain) · [@OpenAI](https://www.youtube.com/@OpenAI) (OpenAI) · [@Sourcegraph](https://www.youtube.com/@Sourcegraph) (Sourcegraph) · [@QodoAI](https://www.youtube.com/@QodoAI) (Qodo) · [@GitHub](https://www.youtube.com/@GitHub) (GitHub) · [@replit](https://www.youtube.com/@replit) (Replit) · [@cursor_ai](https://www.youtube.com/@cursor_ai) (Cursor) · [@StripeDev](https://www.youtube.com/@StripeDev) (Stripe Developers) · [@VercelHQ](https://www.youtube.com/@VercelHQ) (Vercel)
 
 ### Labs and vendors
 
-[@Sentry-monitoring](https://www.youtube.com/@Sentry-monitoring) (Sentry) **top signal** · [@OpenAI](https://www.youtube.com/@OpenAI) (OpenAI) **top signal** · [@anthropic-ai](https://www.youtube.com/@anthropic-ai) (Anthropic) · [@LangChain](https://www.youtube.com/@LangChain) (LangChain) **top signal** · [@cursor_ai](https://www.youtube.com/@cursor_ai) (Cursor) **top signal** · [@GitHub](https://www.youtube.com/@GitHub) (GitHub) **top signal** · [@Sourcegraph](https://www.youtube.com/@Sourcegraph) (Sourcegraph) **top signal** · [@VercelHQ](https://www.youtube.com/@VercelHQ) (Vercel) · [@replit](https://www.youtube.com/@replit) (Replit) **top signal** · [@kirodotdev](https://www.youtube.com/@kirodotdev) (Kiro) · [@warpdotdev](https://www.youtube.com/@warpdotdev) (Warp) **top signal** · [@linear](https://www.youtube.com/@linear) (Linear) · [@JetBrainsTV](https://www.youtube.com/@JetBrainsTV) (JetBrains) · [@windsurf](https://www.youtube.com/@windsurf) (Windsurf) · [@poolsideai](https://www.youtube.com/@poolsideai) (Poolside) · [@lovable](https://www.youtube.com/@lovable) (Lovable) · [@Boltdotnew](https://www.youtube.com/@Boltdotnew) (Bolt.new) · [@googlecloudtech](https://www.youtube.com/@googlecloudtech) (Google Cloud) · [@Grok](https://www.youtube.com/@Grok) (xAI; about page links to x.ai) · [@Databricks](https://www.youtube.com/@Databricks) (Databricks) · [@Composio](https://www.youtube.com/@Composio) (Composio)
+[@Sentry-monitoring](https://www.youtube.com/@Sentry-monitoring) (Sentry) **top signal** · [@OpenAI](https://www.youtube.com/@OpenAI) (OpenAI) **top signal** · [@anthropic-ai](https://www.youtube.com/@anthropic-ai) (Anthropic) · [@LangChain](https://www.youtube.com/@LangChain) (LangChain) **top signal** · [@cursor_ai](https://www.youtube.com/@cursor_ai) (Cursor) **top signal** · [@GitHub](https://www.youtube.com/@GitHub) (GitHub) **top signal** · [@Sourcegraph](https://www.youtube.com/@Sourcegraph) (Sourcegraph) **top signal** · [@VercelHQ](https://www.youtube.com/@VercelHQ) (Vercel) **top signal** · [@replit](https://www.youtube.com/@replit) (Replit) **top signal** · [@kirodotdev](https://www.youtube.com/@kirodotdev) (Kiro) · [@warpdotdev](https://www.youtube.com/@warpdotdev) (Warp) **top signal** · [@linear](https://www.youtube.com/@linear) (Linear) · [@JetBrainsTV](https://www.youtube.com/@JetBrainsTV) (JetBrains) · [@windsurf](https://www.youtube.com/@windsurf) (Windsurf) · [@poolsideai](https://www.youtube.com/@poolsideai) (Poolside) · [@lovable](https://www.youtube.com/@lovable) (Lovable) · [@Boltdotnew](https://www.youtube.com/@Boltdotnew) (Bolt.new) · [@googlecloudtech](https://www.youtube.com/@googlecloudtech) (Google Cloud) · [@Grok](https://www.youtube.com/@Grok) (xAI; about page links to x.ai) · [@Databricks](https://www.youtube.com/@Databricks) (Databricks) · [@Composio](https://www.youtube.com/@Composio) (Composio)
 
 ### Open-source builders
 

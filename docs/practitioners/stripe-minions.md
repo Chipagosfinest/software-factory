@@ -1,6 +1,6 @@
 # Stripe Minions
 
-*Refreshed 2026-11-23*
+*Refreshed 2026-11-30*
 
 ## What they do
 
@@ -21,6 +21,8 @@ Cited from Stripe's Minions posts as recorded in [sandbox isolation](../patterns
 On November 19, 2026, two Stripe Developers talks describe the current production shape. Orbit is the in-house web app for agentic engineering. It is about four months old, used weekly by 92% of engineers, and about 50% of pull requests pass through it. Explorer is the cloud-hosted harness. It stays online and starts a per-branch devbox only when it needs to write code. Minions remain one prompt to a pull request, with no conversation. They produce about 9,000 pull requests a week, about 20% of all pull requests, up from about 1,000 at the speaker's previous talk. Most services now include a `test.md` that tells any agent how to test that service. With synthetic test data, a Minion can start the service, open the UI in a browser, and return before-and-after screenshots.
 
 Gru is an on-box adversarial reviewer. It argues with the Minion, looking for defects, cross-service dependencies, and ways to shrink the diff, before anything reaches CI. The Minion can accept or push back until they agree. The first talk says pull requests then merge about 20 minutes faster at scale. Mark Doyle says about 15–20 minutes faster on average. Doyle also says a Minion reports back only once CI is green, including nearly 3 million Ruby unit tests, and once the agent has run the code or opened the UI. Work that needs many rounds, such as front-end design, stays on interactive harnesses such as Claude Code or Codex. Owning the harness lets the team change behavior overnight in a codebase of almost 300 million lines. The example is a deterministic phase that slims down tests after models started writing too many. One Slack investigation of slow tool calls in the Minions harness produced a flame graph and 10–15 optimization pull requests within a week. About 5% of Stripe engineers work on developer productivity. The reasons given for building in-house are that code is already written on VMs, Stripe wants to stay model-agnostic, and engineer-agent conversations stay inside Orbit.
+
+On November 25, 2026, Vincenzo Chianese, an engineer at Stripe, described what the team learned building mcp.stripe.com. The talk was recorded at the Stripe developer meetup in New York on October 22. The description says the API has more than 500 endpoints, and that handing every endpoint to an agent as an MCP tool did not work. Chapters name exposing everything, a terminology mismatch, and client tool freezing. The talk calls the solution dynamic tools ([video](https://www.youtube.com/watch?v=9ebdbOLm5xs)).
 
 ## Patterns shown
 
@@ -48,6 +50,7 @@ Gru is an on-box adversarial reviewer. It argues with the Minion, looking for de
 | about 15–20 minutes | Faster merges on average, in Doyle's account of Gru | [2026-11-19 interview](https://www.youtube.com/watch?v=Ev47nMM5Jf4) |
 | nearly 3 million | Ruby unit tests that must pass before a Minion reports back | Same |
 | almost 300 million | Lines in the codebase a harness change applies to overnight | [2026-11-19 talk](https://www.youtube.com/watch?v=Yuo2V3f0ltY) |
+| more than 500 | API endpoints; handing each to an agent as an MCP tool did not work | [2026-11-25 talk](https://www.youtube.com/watch?v=9ebdbOLm5xs) |
 
 ## Sources
 
@@ -56,3 +59,4 @@ Gru is an on-box adversarial reviewer. It argues with the Minion, looking for de
 - [ByteByteGo analysis](https://blog.bytebytego.com/p/how-stripes-minions-ship-1300-prs)
 - [Minions ship 9,000 pull requests a week](https://www.youtube.com/watch?v=Yuo2V3f0ltY) (2026-11-19)
 - [Why Stripe's coding agents argue before they open a PR](https://www.youtube.com/watch?v=Ev47nMM5Jf4) (2026-11-19)
+- [Making Stripe APIs work for agents](https://www.youtube.com/watch?v=9ebdbOLm5xs) (2026-11-25)

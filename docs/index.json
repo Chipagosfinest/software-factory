@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated": "2026-11-23",
+  "generated": "2026-11-30",
   "docCount": 142,
   "decisionMap": [
     {
@@ -1884,7 +1884,7 @@
         "profiles"
       ],
       "sources": [],
-      "lastUpdated": "2026-11-23",
+      "lastUpdated": "2026-11-30",
       "keyNumbers": [],
       "relatedDocs": [
         "harness-engineering",
@@ -1905,9 +1905,10 @@
         "https://x.com/AmpCode/status/2115912054964179204",
         "https://x.com/AmpCode/status/2116243991922671619",
         "https://x.com/AmpCode/status/2117995287859929166",
-        "https://x.com/sqs/status/2121728182235881656"
+        "https://x.com/sqs/status/2121728182235881656",
+        "https://x.com/AmpCode/status/2125620530456023380"
       ],
-      "lastUpdated": "2026-11-16",
+      "lastUpdated": "2026-11-30",
       "keyNumbers": [
         "$10 credits in the bug-fix email",
         "500s during rollout",
@@ -1933,12 +1934,14 @@
         "https://www.claude.com/blog/code-review",
         "https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation",
         "https://x.com/bcherny/status/2113333859907747871",
-        "https://x.com/bcherny/status/2115491259381072269"
+        "https://x.com/bcherny/status/2115491259381072269",
+        "https://x.com/bcherny/status/2124961485801836573"
       ],
-      "lastUpdated": "2026-11-01",
+      "lastUpdated": "2026-11-30",
       "keyNumbers": [
         "80.9% SWE-bench Verified (historical)",
-        "$2.5B ARR"
+        "$2.5B ARR",
+        "100% of Cherny's code (his claim, Opus 4.5)"
       ],
       "relatedDocs": [],
       "patterns": [
@@ -1992,15 +1995,19 @@
         "https://x.com/cognition/status/2122737511684587551",
         "https://x.com/cognition/status/2123813355538239878",
         "https://x.com/ScottWu46/status/2122776629995049377",
-        "https://x.com/ryancarson/status/2124174540204880154"
+        "https://x.com/ryancarson/status/2124174540204880154",
+        "https://x.com/cognition/status/2125305349414523061",
+        "https://x.com/cognition/status/2125659035231780966",
+        "https://x.com/walden_yan/status/2125358661153497242"
       ],
-      "lastUpdated": "2026-11-23",
+      "lastUpdated": "2026-11-30",
       "keyNumbers": [
         "67% PR merge rate",
         "Devin Fusion 68",
         "Devin Review 2.0 up to 5x cheaper and 1.5x faster",
         "Basis: 20-hour accounting tasks to 30 minutes",
-        "Devin Bots: a bot leads agents that merge thousands of PRs a week"
+        "Devin Bots: a bot leads agents that merge thousands of PRs a week",
+        "SWE-2.1 free for two weeks on Devin Pro, Max, and Teams"
       ],
       "relatedDocs": [],
       "patterns": [
@@ -2076,12 +2083,19 @@
         "https://x.com/hwchase17/status/2121635683999883577",
         "https://x.com/hwchase17/status/2121636034303905911",
         "https://x.com/hwchase17/status/2123802088547250358",
-        "https://x.com/hwchase17/status/2123853805276348782"
+        "https://x.com/hwchase17/status/2123853805276348782",
+        "https://www.youtube.com/watch?v=ID6SE3eY3PY",
+        "https://www.youtube.com/watch?v=fMA3UavzbLo",
+        "https://www.youtube.com/watch?v=emId9_O2sU8"
       ],
-      "lastUpdated": "2026-11-23",
+      "lastUpdated": "2026-11-30",
       "keyNumbers": [
         "52.8\u219266.5% Terminal Bench",
-        "+13.7pp harness-only"
+        "+13.7pp harness-only",
+        "47 GTM graphs",
+        "about 46 meetings/week at $170",
+        "about 40% cheaper contact enrichment",
+        "3,000+ Content Studio assets"
       ],
       "relatedDocs": [
         "youtube"
@@ -2300,14 +2314,16 @@
         "https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents-part-2",
         "https://blog.bytebytego.com/p/how-stripes-minions-ship-1300-prs",
         "https://www.youtube.com/watch?v=Yuo2V3f0ltY",
-        "https://www.youtube.com/watch?v=Ev47nMM5Jf4"
+        "https://www.youtube.com/watch?v=Ev47nMM5Jf4",
+        "https://www.youtube.com/watch?v=9ebdbOLm5xs"
       ],
-      "lastUpdated": "2026-11-23",
+      "lastUpdated": "2026-11-30",
       "keyNumbers": [
         "1,300+ PRs/week",
         "~10s devbox startup",
         "about 9,000 PRs/week produced, about 20% of PRs",
-        "Orbit weekly use 92%"
+        "Orbit weekly use 92%",
+        "more than 500 API endpoints"
       ],
       "relatedDocs": [],
       "patterns": [
@@ -2359,14 +2375,17 @@
         "https://x.com/rauchg/status/2121711321347715093",
         "https://vercel.com/blog/death-to-long-lived-static-credentials",
         "https://x.com/cramforce/status/2121646284612501738",
-        "https://x.com/cramforce/status/2123926740842213768"
+        "https://x.com/cramforce/status/2123926740842213768",
+        "https://www.youtube.com/watch?v=DPqWxjibwuY"
       ],
-      "lastUpdated": "2026-11-23",
+      "lastUpdated": "2026-11-30",
       "keyNumbers": [
         "20 worldwide clusters",
         "millions of microVMs per day",
         "Not secure label 2026-11-30 for long-lived Marketplace secrets",
-        "delist January 2027 without secure auth"
+        "delist January 2027 without secure auth",
+        "99.6% faster CI that week, not yet landed",
+        "100 subagents on Vercel Sandbox (chapter title)"
       ],
       "relatedDocs": [],
       "patterns": [
@@ -3004,10 +3023,15 @@
         "https://www.youtube.com/watch?v=MBqlLGilgpo",
         "https://x.com/linear/status/2120925693177696366",
         "https://x.com/karrisaarinen/status/2120928839882936621",
-        "https://x.com/linear/status/2120984092699496619"
+        "https://x.com/linear/status/2120984092699496619",
+        "https://x.com/karrisaarinen/status/2125633167545745591",
+        "https://x.com/karrisaarinen/status/2127266538051055896"
       ],
-      "lastUpdated": "2026-11-16",
-      "keyNumbers": [],
+      "lastUpdated": "2026-11-30",
+      "keyNumbers": [
+        "about 20 minutes from a Friday decision to production",
+        "about 15 PRs/week, called 10x"
+      ],
       "relatedDocs": [],
       "patterns": [
         "orchestration",
@@ -3051,9 +3075,11 @@
         "https://x.com/warpdotdev/status/2118412166034538775",
         "https://x.com/BHolmesDev/status/2118411592627052937",
         "https://warp.dev/merge-risk",
-        "https://www.youtube.com/watch?v=uPCH2axUpbc"
+        "https://www.youtube.com/watch?v=uPCH2axUpbc",
+        "https://x.com/BHolmesDev/status/2125712465015304358",
+        "https://x.com/BHolmesDev/status/2125590337888608532"
       ],
-      "lastUpdated": "2026-11-16",
+      "lastUpdated": "2026-11-30",
       "keyNumbers": [
         "3x cost for the review loop on Warp's own task"
       ],
@@ -3080,9 +3106,10 @@
         "https://zed.dev/docs/ai/external-agents",
         "https://x.com/zeddotdev/status/2121279582703628747",
         "https://x.com/zeddotdev/status/2121284258706719186",
-        "https://x.com/zeddotdev/status/2121650009158435324"
+        "https://x.com/zeddotdev/status/2121650009158435324",
+        "https://x.com/zeddotdev/status/2126335304193970203"
       ],
-      "lastUpdated": "2026-11-16",
+      "lastUpdated": "2026-11-30",
       "keyNumbers": [],
       "relatedDocs": [],
       "patterns": [
@@ -3100,9 +3127,10 @@
       "children": [],
       "tags": [],
       "sources": [
-        "https://www.jetbrains.com/junie/"
+        "https://www.jetbrains.com/junie/",
+        "https://x.com/zeddotdev/status/2126335304193970203"
       ],
-      "lastUpdated": "2026-11-02",
+      "lastUpdated": "2026-11-30",
       "keyNumbers": [],
       "relatedDocs": [],
       "patterns": [
@@ -3702,9 +3730,10 @@
       "children": [],
       "tags": [],
       "sources": [
-        "https://www.greptile.com/docs"
+        "https://www.greptile.com/docs",
+        "https://x.com/greptile/status/2127440017949917598"
       ],
-      "lastUpdated": "2026-11-02",
+      "lastUpdated": "2026-11-30",
       "keyNumbers": [],
       "relatedDocs": [],
       "patterns": [
@@ -4066,7 +4095,7 @@
         "youtube"
       ],
       "sources": [],
-      "lastUpdated": "2026-11-23",
+      "lastUpdated": "2026-11-30",
       "keyNumbers": [],
       "relatedDocs": [
         "x-insights",
@@ -4163,9 +4192,20 @@
         "https://x.com/opencode/status/2124886266835505473",
         "https://x.com/opencode/status/2124037654639468759",
         "https://x.com/hwchase17/status/2123802088547250358",
-        "https://x.com/hwchase17/status/2123853805276348782"
+        "https://x.com/hwchase17/status/2123853805276348782",
+        "https://x.com/bcherny/status/2124961485801836573",
+        "https://x.com/cognition/status/2125305349414523061",
+        "https://x.com/cognition/status/2125659035231780966",
+        "https://x.com/walden_yan/status/2125358661153497242",
+        "https://x.com/BHolmesDev/status/2125712465015304358",
+        "https://x.com/BHolmesDev/status/2125590337888608532",
+        "https://x.com/AmpCode/status/2125620530456023380",
+        "https://x.com/zeddotdev/status/2126335304193970203",
+        "https://x.com/karrisaarinen/status/2125633167545745591",
+        "https://x.com/karrisaarinen/status/2127266538051055896",
+        "https://x.com/greptile/status/2127440017949917598"
       ],
-      "lastUpdated": "2026-11-23",
+      "lastUpdated": "2026-11-30",
       "keyNumbers": [
         "Devin Fusion 68 on Coding Agent Index",
         "71% saved 20+ hours (Utah Claude Code pilot)",
@@ -4175,7 +4215,9 @@
         "SlopCodeBench owner prompt, preliminary, 10% through",
         "OpenAI persistent agents: over 500",
         "Basis 20 hours to 30 minutes",
-        "Dex Horthy: Linear sweep 245k tokens to 23k, 7 minutes to 36 seconds"
+        "Dex Horthy: Linear sweep 245k tokens to 23k, 7 minutes to 36 seconds",
+        "Cherny: Opus 4.5 wrote 100% of his code",
+        "Saarinen: about 15 PRs/week on a personal email app"
       ],
       "relatedDocs": [
         "harness-engineering-openai",
@@ -4195,7 +4237,10 @@
         "linear-agents",
         "cognition-devin",
         "cursor",
-        "opencode"
+        "opencode",
+        "anthropic-claude-code",
+        "greptile",
+        "jetbrains-junie"
       ]
     },
     {
@@ -4248,16 +4293,25 @@
         "https://www.youtube.com/watch?v=JSC8eVojIWY",
         "https://www.youtube.com/watch?v=wWD-bAu8hyg",
         "https://www.youtube.com/@StripeDev",
-        "https://www.youtube.com/@cursor_ai"
+        "https://www.youtube.com/@cursor_ai",
+        "https://www.youtube.com/@VercelHQ",
+        "https://www.youtube.com/watch?v=9ebdbOLm5xs",
+        "https://www.youtube.com/watch?v=ID6SE3eY3PY",
+        "https://www.youtube.com/watch?v=fMA3UavzbLo",
+        "https://www.youtube.com/watch?v=emId9_O2sU8",
+        "https://www.youtube.com/watch?v=DPqWxjibwuY"
       ],
-      "lastUpdated": "2026-11-23",
+      "lastUpdated": "2026-11-30",
       "keyNumbers": [
         "JPMC: months to minutes",
         "OpenAI CI agent >1,000 hours",
         "Warp review loop 3x cost on their task",
         "Stripe Minions about 9,000 PRs/week",
         "Cursor Projects: 972 PRs in 15 days",
-        "Marks & Spencer control plane across about 5,000 repos"
+        "Marks & Spencer control plane across about 5,000 repos",
+        "LangChain GTM: 47 graphs, about 46 meetings/week at $170",
+        "Vercel CI 99.6% faster that week, not yet landed",
+        "Stripe API more than 500 endpoints"
       ],
       "relatedDocs": [
         "sentry-seer",
@@ -4277,7 +4331,8 @@
         "governance-safety",
         "stripe-minions",
         "cursor",
-        "marks-and-spencer"
+        "marks-and-spencer",
+        "vercel"
       ]
     },
     {
