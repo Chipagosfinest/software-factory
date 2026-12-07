@@ -1,6 +1,6 @@
 # Vercel
 
-*Refreshed 2026-11-30*
+*Refreshed 2026-12-07*
 
 ## What they do
 
@@ -19,6 +19,8 @@ Vercel Security Review is source-code-aware security review combined with knowle
 On November 14, 2026, Guillermo Rauch described the ship path as the agent writing feature-gated code, verification gates on push (proof checking and security audits), and the agent watching metrics, through `vercel flags`, `vercel metrics`, and `vercel deploy`. The same day, Malte Ubl's post on long-lived static credentials says API keys and database passwords that get reused, often with no expiration, leak into repos and chats, get stolen, or get revealed by prompt injection. Vendors that do not support OIDC from Vercel and still use long-lived secrets get a "Not secure" label on their Marketplace listing by November 30, 2026. Vendors that do not offer secure auth are delisted in January 2027. His summary of the Cursor incident is that static credentials leaked through stolen LLM transcripts.
 
 On November 20, 2026, Malte Ubl merged per-harness tool mappings into the Vercel Board skill. Each mapping translates that harness's tools for talking to other agents into the matching Board commands, so a model trained on its own tools can use the cloud board. He says the mappings cover the common harnesses.
+
+On December 6, 2026, Guillermo Rauch said fx.sh has passed 20,000 core tests, out of about 30,000 total verifications for each release, and that a stronger verification loop lets agents land pull requests faster ([post](https://x.com/rauchg/status/2129406860239520128)). The same day he said local versus remote agents is a false dichotomy. Vercel Board coordinates agents across local, cloud, and hybrid, is harness- and model-agnostic, and takes bring-your-own subscriptions. He says there will not be one agent, one model, or one factory ([post](https://x.com/rauchg/status/2129681590657888542)).
 
 On November 23, 2026, a Vercel video with Malte Ubl and Andrew Qu says, in the description, that Malte made Vercel's CI 99.6% faster that week and that the change had not yet landed. Chapters include 54 pull requests to optimize Next.js, 100 subagents on Vercel Sandbox, landing the pull requests and donating tokens, and whether agents still need an @-mention. The chapters also cover device-bound cookies (DBSC) and DPoP for CLIs, and threat models for agents and CLIs ([video](https://www.youtube.com/watch?v=DPqWxjibwuY)).
 
@@ -48,6 +50,8 @@ Other October 2026 posts in X insights, not used as the primary source for this 
 | 99.6% | Faster Vercel CI that week, as the description states it; not yet landed | [2026-11-23 video](https://www.youtube.com/watch?v=DPqWxjibwuY) |
 | 100 | Subagents on Vercel Sandbox, a chapter title | Same |
 | 54 | Pull requests to optimize Next.js, a chapter title | Same |
+| 20,000 | Core tests fx.sh has passed | [2026-12-06 post](https://x.com/rauchg/status/2129406860239520128) |
+| about 30,000 | Total verifications per release, same post | Same |
 
 ## Sources
 
@@ -61,3 +65,5 @@ Other October 2026 posts in X insights, not used as the primary source for this 
 - [Static credentials, 2026-11-14](https://x.com/cramforce/status/2121646284612501738)
 - [Per-harness tool mappings, 2026-11-20](https://x.com/cramforce/status/2123926740842213768)
 - [Should Agents Get Their Own Message Board?](https://www.youtube.com/watch?v=DPqWxjibwuY) (2026-11-23)
+- [20,000 core tests, 2026-12-06](https://x.com/rauchg/status/2129406860239520128)
+- [Vercel Board across local and cloud, 2026-12-06](https://x.com/rauchg/status/2129681590657888542)

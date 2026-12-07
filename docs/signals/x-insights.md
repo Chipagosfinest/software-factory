@@ -1,12 +1,122 @@
 # X Insights
 
-*Refreshed 2026-11-30*
+*Refreshed 2026-12-07*
 
 Running log of insights those teams publish on X. Newer collection runs are prepended above older ones.
 
 ## Research Method
 
-First-party posts from team accounts, November 24 – November 30, 2026. Reposts from unverified accounts are excluded. Each entry records the handle, date, post, a short reading of the claim, and the closest topic already in this repo. The November 23 Claude Ship post is included because it was not in the previous collection.
+First-party posts from team accounts, December 1 – December 7, 2026. Reposts from unverified accounts are excluded. Each entry records the handle, date, post, a short reading of the claim, and the closest topic already in this repo. Long posts were read in full. Where a post points at a write-up, that page was opened and the summary says so. The November 30 Codex Cloud post is included because it was not in the previous collection.
+
+## 2026-12-07
+
+### @warpdotdev (Warp) and @BHolmesDev (Ben Holmes, Warp) — 2026-12-01 and 2026-12-02
+
+[Factory Blueprints](https://x.com/warpdotdev/status/2127817777096384544) and [factory.yaml](https://x.com/BHolmesDev/status/2128230520068915221)
+
+Warp introduces Factory Blueprints: define a software factory as code, with stages, transitions, and human gates, plus live diagrams and self-improvement flows. The next day Ben Holmes describes the pipeline his team is running, defined in `factory.yaml` and drawn as a state diagram. The stages are research, triage, design exploration, spec, implementation, security-check, and code review. Research is optional. It uses a lightweight model (Luna series) in a separate read-only worker and collapses findings into a small report. Code changes go to a task worker that does most of the work in one context window.
+
+A start stage routes the ask: mock something out to design exploration, a plan to spec, a trivial assignment to implement, a pull-request review to review, and an ambiguous or unknown scope to triage. Transitions are declared, with human checkpoints at key decisions. During a stage the agent can use subagent swarms or another orchestration strategy. Triage tracks work on Linear, can ask design questions, can recommend a spec, and moves to implementation once open questions are resolved. Review is the default, and the agent can skip it when the full effect is obvious on sight, such as copy tweaks, flag flips, or config changes. Holmes says their own benchmarking found the quality gain on obvious changes was marginal next to the token cost of reviewing every pull request. A security-check runs when a diff touches security-sensitive surfaces and can escalate to a person with proposed changes. Implementation includes end-to-end UI verification: a skill for sandboxing the app, and computer use as a default subagent. A second agent graph for QA wakes on a cron and looks for bugs in the frontend.
+
+**Related:** [Warp](../practitioners/warp.md), [Verification](../patterns/verification/README.md), [Orchestration](../patterns/orchestration/README.md), [Governance and Safety](../patterns/governance-safety/README.md)
+
+### @linear (Linear) and @karrisaarinen (Karri Saarinen, Linear) — 2026-12-02, 2026-12-06, and 2026-12-07
+
+[cal.com](https://x.com/linear/status/2128146464840798290), [low-creativity work](https://x.com/karrisaarinen/status/2129481373199343979), and [automation](https://x.com/karrisaarinen/status/2129737435324260549)
+
+Linear says cal.com fixed 600 bugs in a matter of weeks. The post's timestamps are the pipeline: a Linear agent in Slack files the bug in Triage, an automation rates complexity, a coding agent drafts a pull request, a second automation checks CI, and low-risk pull requests auto-merge while the rest go to an engineer.
+
+Saarinen, answering a post that says not to make software factories, writes that factories are for low-creativity work: bug fixes, docs pages, assets, maintenance, chores, and expanding, where the outcome is standard or not something the team cares much about. The shape he names is triage into Linear, an automatic investigation and fix, and more time spent on what makes the product good. The next day he says the word to use is automation. Automate what you understand, what happens at high volume, and what you do not want to do or where your effort does not change the output. At Linear that includes bugs, errors, and crashes (triage, an agent investigates, connects over MCP, and makes a fix, a report, or a docs update), asset creation, removing unused feature flags and code, QA on every change that comes back with videos and screenshots, performance monitoring, and customer asks. He says automating one high-volume job is the valuable part, and that 1,000 bugs a week or a month is enough of a target. He says not to try to automate every kind of work at once.
+
+**Related:** [Linear agents](../practitioners/linear-agents.md), [Orchestration](../patterns/orchestration/README.md), [Verification](../patterns/verification/README.md)
+
+### @leerob (Lee Robinson, Cursor) — 2026-12-05
+
+[Post](https://x.com/leerob/status/2129232421195555192)
+
+Lee Robinson says every human decision, steer, and comment needs to be training data for the software engineering flywheel. Agents should never make the same error twice. Fixes need to be turned into code, skills, CI, and scripts that prevent that issue.
+
+**Related:** [Cursor](../practitioners/cursor.md), [Self-Improvement](../patterns/self-improvement/README.md), [Verification](../patterns/verification/README.md)
+
+### @hwchase17 (Harrison Chase, LangChain) — 2026-12-05
+
+[Post](https://x.com/hwchase17/status/2129260263098679585) and [article](https://x.com/i/article/2129254598766628864)
+
+The article is "The unreasonable effectiveness of ticketing systems for agents." Chase splits the design by who creates the ticket and who does it. Humans creating tickets for agents fits many similar, independent tasks that people can enumerate and verify. He quotes a line from a conversation with Ali Ghodsi: if you want to automate something, create a ticket for it and close it when it is done. He says that is how enterprises get evals and specs, because finished tickets are a metric to hill-climb. Customer support is the example, and he says a team can create the ticketing system rather than wait for one that already exists.
+
+Agents creating tickets for humans is how LangChain's internal GTM agent asks for help. The agent does outbound, inbound, and account work. It stays on, and it is not autonomous for sending email or LinkedIn messages. Each rep has a dashboard of tasks the agent is blocked on. He calls that async human-in-the-loop. Agents creating tickets for agents is his account of Factory workstreams: agents drive long-running goals, often by spawning subagents, and Factory gave them a ticketing system so the work is not kept only in context. He says that is long-horizon state and agent-to-agent communication. The GTM team wants a path where a person does the first tasks and the agent then completes its own tickets.
+
+**Related:** [LangChain Deep Agents](../practitioners/langchain-deep-agents.md), [Factory.ai](../practitioners/factory-ai.md), [Orchestration](../patterns/orchestration/README.md), [Verification](../patterns/verification/README.md)
+
+### @rauchg (Guillermo Rauch, Vercel) — 2026-12-06
+
+[20,000 core tests](https://x.com/rauchg/status/2129406860239520128) and [Vercel Board](https://x.com/rauchg/status/2129681590657888542)
+
+Rauch says fx.sh has passed 20,000 core tests, out of about 30,000 total verifications for each release. He calls it a compounding investment: a stronger verification loop lets agents land pull requests faster and raises the quality of the product. The same day he says local versus remote agents is a false dichotomy. Vercel Board helps agents coordinate work across local, cloud, and hybrid. It is harness- and model-agnostic and accepts bring-your-own subscriptions. He says there will never be one agent, one model, or one factory.
+
+**Related:** [Vercel](../practitioners/vercel.md), [Verification](../patterns/verification/README.md), [Orchestration](../patterns/orchestration/README.md)
+
+### @ivanburazin (Ivan Burazin, Daytona) — 2026-12-05
+
+[Post](https://x.com/ivanburazin/status/2129052645000135027)
+
+Ivan Burazin says agents broke CI/CD's scaling math. CI load used to scale with pull requests, and pull requests scaled roughly linearly with engineers. A single engineer can now ship 20–30x the pull requests, and agents push more iterations per pull request because CI is their feedback loop. He says CI compute, overwhelmingly CPU, is compounding, and that CI infrastructure is one of the fastest-growing categories in infrastructure.
+
+**Related:** [Daytona](../practitioners/daytona.md), [Verification](../patterns/verification/README.md)
+
+### @github (GitHub) — 2026-12-05 and 2026-12-06
+
+[Code review](https://x.com/github/status/2129279641105883283) and [Agent Host Protocol](https://x.com/github/status/2129647061729468802)
+
+The December 5 post points at [More agents, fewer blind spots](https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/) (November 30, 2026). GitHub says that at a fixed price, several smaller independent reviewers on complementary models often outperform one reviewer on a stronger model. The post's example: a reviewer with a 60% chance of flagging a bug reaches 84% with two independent runs and 94% with three, and the same reviewer shows diminishing returns after the third run. On ReviewBench, at $3 per pull request, combining GPT-6.1 Sol and Claude Opus 5.5 raised the share of critical bugs caught by 4.9 percentage points, from 61.3% to 66.2%. Findings are merged by voting or by an agent that reconciles them. The rebuilt tiers are Lite (4× GPT-5.6 Luna, voting), Balanced (3× GPT-6.1 Sol, aggregated by GPT-6 Astra), and Max (4× GPT-6.1 Sol, 2× Claude Opus 5.5, and 2× GPT-6 Astra, aggregated by GPT-6.1 Sol). Online experiments covered 1.4 million pull requests, including external ones, from September 16 to October 7 for Lite and Balanced, and 30,000 internal reviews at GitHub and Microsoft from October 2 to 7 for Max. Target cost rises about 6× from one tier to the next. Lite and Balanced typically finish in about four minutes. Max takes about 12 minutes at the median and can take 20 minutes at the 90th percentile. Max leaves about two findings per review, against about 1.1 to 1.2 for Lite and Balanced.
+
+The December 6 post points at [Building the Agent Host Protocol](https://github.blog/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/) (November 17, 2026). Agent Host Protocol is the open standard Copilot uses so a session started in one client continues in another, across VS Code, the Copilot app, mobile, and the cloud. It does not encode how an agent works. Servers implement root, session, and chat channels, and can add channels such as a terminal, MCP, or OpenTelemetry. Clients send actions against reducer state the server owns, so a reconnect replays queued actions. VS Code's host is TypeScript. GitHub's is Rust, for cloud and a wider set of environments. Libraries are available in Rust, TypeScript, Kotlin, Swift, .NET, and Go. A standalone VS Code host is `code agent host`.
+
+**Related:** [GitHub Copilot](../practitioners/github-copilot.md), [Verification](../patterns/verification/README.md), [Harness Engineering](../patterns/harness-engineering/README.md)
+
+### @kirodotdev (Kiro) — 2026-12-01
+
+[Post](https://x.com/kirodotdev/status/2127613708549439792) and [Shared Kiro Crew](https://kiro.dev/blog/crew-for-teams/)
+
+Kiro says Shared Kiro Crew is live: one crew for the team, with shared memory, skills, and schedules, so a correction sticks for everyone. The linked write-up, dated November 30, says a shared crew also shares webhooks, connected tools and their permissions, an identity, and an inference budget. Every session is shared. Personal crews stay separate, and private conversations do not flow into the shared crew. The write-up's example is a payments-client retry rule. A reviewer tells the crew to retry only on timeouts, to compute the remaining budget, and to reuse an idempotency key. The crew writes that down as a skill and applies it on a later client without being asked. A review crew can comment and request changes. It cannot approve or merge. The crew's GitHub or Jira account is its own, not the person who started the task. Memory is a SQLite database with embeddings on the crew's disk. Skills are files, and a team can require approval before the crew creates or updates them. Kiro Crew is open source and can run Kiro, Claude Code, Codex, or another supported coding agent under the same shared memory, skills, and schedules. A shared crew is set up from the Kiro console in an AWS account.
+
+**Related:** [Kiro](../practitioners/kiro.md), [Memory and Knowledge](../patterns/memory-knowledge/README.md), [Governance and Safety](../patterns/governance-safety/README.md)
+
+### @dexhorthy (Dex Horthy) and @matanSF (Matan Grinberg, Factory) — 2026-12-06 and 2026-12-07
+
+[Advice](https://x.com/dexhorthy/status/2129689840921006381) and [specs and skills](https://x.com/matanSF/status/2129804680884871360)
+
+Dex Horthy's post starts at item 2. He says the data suggests models cannot maintain a codebase over time, so a team should maintain system understanding. Plan before building: 30 minutes up front saves hours during review. Do not over-plan: specs have diminishing returns, and some decisions only happen in contact with the code.
+
+Matan Grinberg, replying to a post that cites StrongDM's rule that code must not be written or reviewed by humans, says the useful exercise is codifying requirements and institutional knowledge into specs, linters, tests, docs, skills, and sandboxes. He says that exercise strictly improves the software, and that the artifacts and the workflow are what make a software factory.
+
+**Related:** [Factory.ai](../practitioners/factory-ai.md), [StrongDM Software Factory](../practitioners/strongdm-software-factory.md), [Harness Engineering](../patterns/harness-engineering/README.md), [Verification](../patterns/verification/README.md)
+
+### @OpenAIDevs (OpenAI Developers) and @thsottiaux (Thibault Sottiaux, Codex) — 2026-11-30 and 2026-12-01
+
+[Codex Cloud](https://x.com/OpenAIDevs/status/2127535412822659537) and [Sottiaux](https://x.com/thsottiaux/status/2127630384460668973)
+
+On November 30, OpenAI says Codex can use a browser and a desktop in Codex Cloud to build and test features or reproduce bugs. A person can try the app through a private preview link or connect over SSH. The session can start in the Default environment with no repo, or in an environment with a GitHub or GitLab repo. The next day Thibault Sottiaux writes that 2027 will be the year of Codex Cloud, and that teams who take five minutes to set it up seem quite a bit more productive than teams developing locally.
+
+**Related:** [OpenAI Codex](../practitioners/openai-codex.md), [Background Agents](../patterns/background-agents/README.md), [Verification](../patterns/verification/README.md)
+
+### @cognition (Cognition) — 2026-12-03
+
+[Merged pull requests](https://x.com/cognition/status/2128555235354292489) and [AWS Transform](https://x.com/cognition/status/2128278587392262504)
+
+Cognition says it has raised over $3 billion at a $78 billion valuation, led by Founders Fund, General Catalyst, Lightspeed, Khosla Ventures, and Avenir. Since September, daily merged Devin pull requests are up 95%, and the run-rate has grown from $900 million to over $1.4 billion.
+
+The same day Cognition introduces Devin in AWS Transform. The post says AWS Transform modernizes legacy code, and Devin takes on the work of getting it running in production on AWS, with engineers reviewing changes and deciding what ships. The [linked post](https://devin.ai/blog/devin-in-aws-transform), dated December 2, says a Devin session starts from the job chat. Devin reads the transformation report and the updated code. In the .NET example, a Linux build can pass existing unit tests without showing whether users can sign in. After a person approves the plan, Devin works on its own branches, runs end-to-end tests, and opens pull requests against the transformed branch. Each one shows up as a review task with the diff, CI status, test results, and screenshots or recordings. The orchestrator runs in the customer's account on Amazon Bedrock AgentCore Runtime. The installation creates two IAM roles, and neither gives Devin AWS credentials. Installations use OIDC rather than long-lived AWS keys, and AWS Secrets Manager stores the Devin API key. A live Amazon Cognito sign-in stays unverified until the customer provides a staging environment.
+
+**Related:** [Cognition Devin](../practitioners/cognition-devin.md), [Verification](../patterns/verification/README.md), [Governance and Safety](../patterns/governance-safety/README.md)
+
+### @OfirPress (Ofir Press, SWE-bench) — 2026-12-03
+
+[Post](https://x.com/OfirPress/status/2128595934590435602)
+
+Ofir Press quotes a post introducing mini-swarm, a simple multi-agent baseline that on SWE-sweep matches a single agent run sequentially, while using fewer tokens. He writes that Anthropic's recent system cards show multi-agent swarms do not surpass single-agent systems on ProgramBench: same accuracy, done faster. He says this post reproduces that finding on SWE-sweep with a very simple multi-agent harness.
+
+**Related:** [SWE-bench](../practitioners/swe-bench.md), [Orchestration](../patterns/orchestration/README.md), [Verification](../patterns/verification/README.md)
 
 ## 2026-11-30
 

@@ -1,12 +1,102 @@
 # YouTube
 
-*Refreshed 2026-11-30*
+*Refreshed 2026-12-07*
 
-Running log of official YouTube channels for teams in [Practitioners](../practitioners/README.md), plus the teaching videos those channels published from 2026-09-03 through 2026-11-30. Newer entries are prepended.
+Running log of official YouTube channels for teams in [Practitioners](../practitioners/README.md), plus the teaching videos those channels published from 2026-09-03 through 2026-12-07. Newer entries are prepended.
 
 ## Research method
 
-Checked 2026-11-30. A channel is listed only when its about page links to the team's own site, or its description names that site. Each video below was opened and attributed with YouTube's oEmbed (`author_url` on the official channel) and a published date from the channel's Atom feed. Takeaways are from the spoken content, except where noted. The 2026-11-04 Sentry entry uses the livestream description only. The 2026-11-30 entries are summarized from the video description and chapter titles in the official channels' Atom feeds. For the Stripe talk, the chapter title truncated in the feed was confirmed from the talk as dynamic tools. The Sentry channel (priority) published no new videos from 2026-11-23 to 2026-11-30. Name-only collisions are excluded, including `@sentryai` (a camera company at smartsentry.ai) and tutorial channels that reuse Amp, OpenCode, or Codeium in the handle. Teams with no verified channel are omitted, including Factory, Cognition, Amp, Cline, Aider, OpenHands, Roo Code, Runloop, Tessl, Magic, Tabnine, Mistral, and Paperclip.
+Checked 2026-12-07. A channel is listed only when its about page links to the team's own site, or its description names that site. Each video below was opened and attributed with YouTube's oEmbed (`author_url` on the official channel) and a published date from the channel's Atom feed. Takeaways are from the spoken content, except where noted. The 2026-11-04 Sentry entry uses the livestream description only. The 2026-11-30 entries are summarized from the video description and chapter titles in the official channels' Atom feeds. For the Stripe talk, the chapter title truncated in the feed was confirmed from the talk as dynamic tools. The 2026-12-07 entries are summarized from the video description and chapter titles in the official channels' Atom feeds, except the Cloudflare Connect sessions, which use the official transcripts published with those sessions. YouTube did not return caption tracks for the other videos in this pass. The Sentry channel (priority) published no new videos from 2026-12-01 to 2026-12-07. The channel previously listed as `@cursor_ai` now presents as Grok Build (`@grok_build`); oEmbed `author_url` for its December videos is that handle, and the channel id is unchanged (`UC6YYHJzM6PhZ2Yey9BQiUaw`). Name-only collisions are excluded, including `@sentryai` (a camera company at smartsentry.ai) and tutorial channels that reuse Amp, OpenCode, or Codeium in the handle. Teams with no verified channel are omitted, including Factory, Cognition, Amp, Cline, Aider, OpenHands, Roo Code, Runloop, Tessl, Magic, Tabnine, Mistral, and Paperclip.
+
+## 2026-12-07
+
+### Warp — Factory Blueprints, and three levels of formal verification
+
+[Factories as code](https://www.youtube.com/watch?v=PV7m8p-fsxc) · [Formal verification](https://www.youtube.com/watch?v=V549brOY5ow) · 2026-12-01 and 2026-12-04
+
+From the descriptions and chapter titles. Factory Blueprints define a software factory as code. The person sets the stages, the worker for each stage, and the human gates, and agents decide how work moves between them. Chapters cover stages, transitions, and gates, YAML, workers and agent sandboxes, and following work through the factory. Docs linked from the description: `docs.warp.dev/factories/blueprints/`.
+
+The December 4 webinar walks through three levels of formal verification for everyday apps: property-based testing with fast-check, sequence model checking with TLA+, and proof-backed code with Bend and Lean. Chapters include a fast-check demo on a Markdown editor, a TLA+ demo of file-sync bugs, and a Q&A on skills and when this is overkill. The description says coding agents are patient enough to uncover bugs before ship if they are given those tools.
+
+**Related:** [Warp](../practitioners/warp.md), [Verification](../patterns/verification/README.md), [Orchestration](../patterns/orchestration/README.md)
+
+### LangChain — traces, goals, retrieval, and Orange's agent stack
+
+[Harness from traces](https://www.youtube.com/watch?v=EoBi4486d24) · [Engine Goals](https://www.youtube.com/watch?v=jQdwBmKmsqo) · [Context retrieval](https://www.youtube.com/watch?v=lpfenT47boI) · [Orange](https://www.youtube.com/watch?v=eCgau90RSq0) · 2026-12-01, 2026-12-03, and 2026-12-07
+
+From the descriptions. On December 1, Harrison Chase says a harness change should be reviewed by a person because it usually propagates to all users. LangSmith Engine clusters issues from traces, proposes fixes, opens pull requests, and adds tests and eval data points. The same day's retrieval video says Deep Agents reads large files about 100 lines at a time and offloads any tool result over about 20,000 tokens to a file. Chapters name three failure modes and a fix for each: search with glob and grep, semantic search, reading a page at a time, returning file paths instead of full results, filtering with subagents, and prompt injection plus out-of-date results.
+
+On December 3, Ben Tannyhill introduces Engine Goals, in public beta. A person states an outcome. Engine turns it into a metric, picks traces, and recommends a change. In the demo, a go-to-market agent's drafted emails need edits. The metric is the share of emails reps send without edits. Engine compares edited drafts with drafts sent as written, finds claims about product capabilities the team does not support yet, and recommends a change to the drafting instructions. Engine is free for new LangSmith Plus users through the end of 2026.
+
+On December 7, Usman Javaid, Group Chief AI Officer at Orange, tells Chase that Orange has more than 400 AI use cases in production. The description says Orange wants to reinvent processes rather than put agents on top of legacy ones, separates employee agents from business agents, standardizes some layers of the stack centrally and builds others bottom-up, and wants to own what it calls its enterprise cortex. His advice in the description is to experiment, and to get governance right before scaling agents.
+
+**Related:** [LangChain Deep Agents](../practitioners/langchain-deep-agents.md), [Harness engineering](../patterns/harness-engineering/README.md), [Memory and knowledge](../patterns/memory-knowledge/README.md), [Verification](../patterns/verification/README.md), [Governance and safety](../patterns/governance-safety/README.md)
+
+### Grok Build — the Cursor channel, rewritten Agents Window, and multiplayer Projects
+
+[Cursor is now Grok Build](https://www.youtube.com/watch?v=Yu6zWJ-xh9E) · [Meet Grok Build](https://www.youtube.com/watch?v=UkbI8NI83zg) · 2026-12-02 and 2026-12-06
+
+oEmbed attributes both videos to Grok Build (`https://www.youtube.com/@grok_build`). They were published on the channel previously listed here as `@cursor_ai`. From the descriptions. Michael and Andrew say the Cursor app is now the Grok Build desktop app. The IDE, cloud agents, and model choice work as before. The rewritten Agents Window is built to run dozens of agents in parallel. The terminal UI runs on a new agent harness with third-party models, and the release includes multiplayer Projects.
+
+The December 6 workshop description adds the mechanism. Matthew Shwery rewrote the Agents Window so heavy work is off the main UI thread. Asim Shrestha's unified terminal UI puts the Cursor CLI and the Grok Build CLI on one harness, with Pager Mode for parallel subagents and compatibility with existing sessions. Grok Build learns from usage, runs multi-step workflows through code mode, and tunes skills, plugins, and MCPs with a `/learn` skill. Fredrika Lindh describes team Projects as one shared space with shared memory, shared tasks, and a coordinator every member can message. The description says that is the setup the team used to build the rewrite. A chapter is titled "Q&A: turning agent corrections into enforceable rules."
+
+**Related:** [Cursor](../practitioners/cursor.md), [Orchestration](../patterns/orchestration/README.md), [Memory and knowledge](../patterns/memory-knowledge/README.md), [Harness engineering](../patterns/harness-engineering/README.md)
+
+### Linear — Cal.com's bug pipeline
+
+[Video](https://www.youtube.com/watch?v=oY72PvPbEfc) · 2026-12-02
+
+From the description. Matt Litherland, head of Product at Cal.com, joined with close to 600 small issues in triage. Engineers worked them on a support rotation, and the fixes took more time than the company could justify. Cal.com rebuilt the workflow around Linear Automations and Linear's cloud coding agent. Within a few weeks the backlog was at zero, and the team now gets through hundreds of tickets a week. The video follows one fix from a Slack message to a merged pull request.
+
+**Related:** [Linear agents](../practitioners/linear-agents.md), [Orchestration](../patterns/orchestration/README.md), [Verification](../patterns/verification/README.md)
+
+### Kiro — shared crew, and memory that follows the person
+
+[Shared Kiro Crew](https://www.youtube.com/watch?v=dYdiZsKmEOs) · [Memory across surfaces](https://www.youtube.com/watch?v=Fd2FaNBUWMU) · 2026-12-01
+
+From the descriptions. Shared Kiro Crew is one agent workspace with a job that continues, not only a task. The description names a code review crew, a dependency crew, an on-call crew, and a feedback triage crew. A correction one teammate makes becomes a skill the whole crew uses. People decide what is approved and merged.
+
+The memory walkthrough says one memory now carries across Kiro IDE, CLI, Kiro Web, the mobile apps, and Kiro Crew. The example is a pull-request naming convention. Kiro saves it in the IDE, Kiro Crew applies it in a pull request it opens without being told, and Kiro Web shows the same memory. Findings and preferences carry the same way. The description says memories can be brought over from another coding agent.
+
+**Related:** [Kiro](../practitioners/kiro.md), [Memory and knowledge](../patterns/memory-knowledge/README.md), [Governance and safety](../patterns/governance-safety/README.md)
+
+### Google Cloud — CodeMender on the agent push path
+
+[Pre-push hooks](https://www.youtube.com/watch?v=__wCl1C8ZYs) · [Secure coding loop](https://www.youtube.com/watch?v=yWZFXxyJ8NI) · 2026-12-01
+
+From the descriptions and chapter titles. Aron Eidelman puts CodeMender on the local loop. Threat-modeling and test-driven skills live in `.agents/skills`. A `PreToolUse` hook in `hooks.json` intercepts `git push`. Fast `cm fix` checks run with local unit tests before code leaves the machine. `cm verify` is the slower path.
+
+The follow-up walks an end-to-end loop. An agent writes a threat model and tests, passes the pre-push scans, and escalates unpatched findings to isolated `cm verify` exploit sandboxes. Work-in-progress branch pushes can use `--no-verify`. A GitHub Action connects the same checks to pull-request review. A chapter is titled "the remediation funnel and human-in-the-loop review."
+
+**Related:** [Verification](../patterns/verification/README.md), [Governance and safety](../patterns/governance-safety/README.md), [Harness engineering](../patterns/harness-engineering/README.md)
+
+### JetBrains — Air, in four minutes
+
+[Video](https://www.youtube.com/watch?v=BRfArTPbVJA) · 2026-12-01
+
+From the description and chapter titles. Kirill Skrygan demos JetBrains Air: any agent in the IDE, including Junie, sessions locally, in a worktree, or in Air Cloud with the laptop closed, a cloud console, and a mobile app. Eco Mode sends simpler tasks to simpler models. The description says that keeps quality and spends 2–3x fewer tokens. Air Teams automations are pipelines that triage issues, fix them, and review the fixes. About 80 teams at JetBrains use them every day. Air Governance shows which agents people use, sets limits per team or role, and supports bring-your-own key.
+
+**Related:** [JetBrains Junie](../practitioners/jetbrains-junie.md), [Orchestration](../patterns/orchestration/README.md), [Governance and safety](../patterns/governance-safety/README.md)
+
+### Cloudflare Connect — agents as distributed systems, Figma's sandboxes, and Code Mode
+
+[Distributed systems](https://www.youtube.com/watch?v=yDoGEqXzR9c) · [Figma Nimbus](https://www.youtube.com/watch?v=KdOr3vm_oaM) · [Code Mode](https://www.youtube.com/watch?v=5F23RcxICrs) · 2026-12-04 and 2026-12-05
+
+From the official transcripts. Sunil Pai says a Cloudflare Agents SDK timeout killed a customer run that was approaching two hours, across three deploys, because he had treated a long run as a hang. He says time was the wrong boundary. He personally knows of a customer doing about 200 deploys a day, and has heard of one in the four digits. Project Think, shipped in April, was an opinionated agent loop on Durable Objects. Crash recovery, idempotency, split brain, and waiting days for a person are the old distributed-systems problems. The Agents SDK persists `.state`, SQL, schedules, and alarms across hibernation, and does not persist ordinary JavaScript fields, `setTimeout`, or in-flight fetches. One Durable Object alarm fans out to a SQLite table of tasks. He says the Cloudflare API is 1.17 million tokens of context, which no current inference provider can hold, and that code mode brings that to 1,000 tokens. Dynamic Workers keep the API key out of the agent's reach. His five rules are one agent per Durable Object, idempotency keys, writing work into a database, budgeting work rather than time, and Dynamic Workers for what the agent can touch.
+
+Pratik Agarwal, a founding engineer on Figma's sandbox platform Nimbus, says Figma Make runs the agent, a dev server, and a browser preview as three steps. A namespace is the JSON contract a product team gives the platform: image, CPU, memory, concurrent capacity, ports, environment, and network policy. A routing key ties a user session to one sandbox so concurrent prompts do not split-brain. A Cloudflare Worker routes to a Durable Object, which starts the container. A daemon he calls Sandbox Z supervises processes, proxies, and health. The preview URL is decoded by a Worker back to that Durable Object, for HTTP and WebSockets. Figma runs tens of thousands of sandboxes across 15 or 20 AI workloads. Provisioning on demand was 5 to 12 seconds at p99. A warm pool per namespace, filled before the prompt is submitted once the user starts typing, brings that under a second. A reconciler health-checks the pool. Pool size follows demand, between the minimum and maximum the product team set.
+
+Rhys Sullivan, founder of Executor, says one tool is fine, five is getting there, about half the context window at 100 tools is names and schemas, and 1,000 tools does not fit. A bash tool does not reduce the tool count. It moves search, chaining, and filtering into a shell, and it pulls in a Unix permission model to call an API. Code Mode turns tools into TypeScript the model can search and call. He names three places to run it: OpenCode's interpreter, which does not execute JavaScript, Cloudflare Dynamic Worker Loaders, and QuickJS, which Pi uses. In the demo, a refund under $20 is an approval rule in that code, and skills are defined in the same bundle. A gateway holds tools and permissions outside the harness so every harness sees the same access.
+
+**Related:** [Cloudflare Sandbox](../practitioners/cloudflare-sandbox.md), [Background agents](../patterns/background-agents/README.md), [Harness engineering](../patterns/harness-engineering/README.md), [Governance and safety](../patterns/governance-safety/README.md)
+
+### Datadog — Bits Detection is not "send a signal, get a decision"
+
+[Video](https://www.youtube.com/watch?v=Ol7PJwhQUZg) · 2026-12-01
+
+From the description. Samantha Scaglione, product manager for Bits Detection, says the first idea was to send a signal to an LLM and get a decision back. Detecting an anomaly and deciding it is an incident are different problems. Watchdog uses statistical methods for anomalies. Impact needs deployments, dependencies, and user experience. The description says the hard part was the system around the model: evaluations, datasets, and guardrails for reliability and cost, and deterministic rules that filter and enrich context before the LLM reasons. The architecture she describes is a hybrid of those rules and the model, balancing cost, latency, and scale.
+
+**Related:** [Datadog Bits](../practitioners/datadog-bits.md), [Verification](../patterns/verification/README.md), [Governance and safety](../patterns/governance-safety/README.md)
 
 ## 2026-11-30
 
@@ -316,11 +406,11 @@ Handles to open for first-party video. **Top signal** marks a channel with an en
 
 ### Top signal
 
-[@Sentry-monitoring](https://www.youtube.com/@Sentry-monitoring) (Sentry) · [@warpdotdev](https://www.youtube.com/@warpdotdev) (Warp) · [@LangChain](https://www.youtube.com/@LangChain) (LangChain) · [@OpenAI](https://www.youtube.com/@OpenAI) (OpenAI) · [@Sourcegraph](https://www.youtube.com/@Sourcegraph) (Sourcegraph) · [@QodoAI](https://www.youtube.com/@QodoAI) (Qodo) · [@GitHub](https://www.youtube.com/@GitHub) (GitHub) · [@replit](https://www.youtube.com/@replit) (Replit) · [@cursor_ai](https://www.youtube.com/@cursor_ai) (Cursor) · [@StripeDev](https://www.youtube.com/@StripeDev) (Stripe Developers) · [@VercelHQ](https://www.youtube.com/@VercelHQ) (Vercel)
+[@Sentry-monitoring](https://www.youtube.com/@Sentry-monitoring) (Sentry) · [@warpdotdev](https://www.youtube.com/@warpdotdev) (Warp) · [@LangChain](https://www.youtube.com/@LangChain) (LangChain) · [@OpenAI](https://www.youtube.com/@OpenAI) (OpenAI) · [@Sourcegraph](https://www.youtube.com/@Sourcegraph) (Sourcegraph) · [@QodoAI](https://www.youtube.com/@QodoAI) (Qodo) · [@GitHub](https://www.youtube.com/@GitHub) (GitHub) · [@replit](https://www.youtube.com/@replit) (Replit) · [@grok_build](https://www.youtube.com/@grok_build) (Grok Build; the channel previously listed as @cursor_ai) · [@StripeDev](https://www.youtube.com/@StripeDev) (Stripe Developers) · [@VercelHQ](https://www.youtube.com/@VercelHQ) (Vercel)
 
 ### Labs and vendors
 
-[@Sentry-monitoring](https://www.youtube.com/@Sentry-monitoring) (Sentry) **top signal** · [@OpenAI](https://www.youtube.com/@OpenAI) (OpenAI) **top signal** · [@anthropic-ai](https://www.youtube.com/@anthropic-ai) (Anthropic) · [@LangChain](https://www.youtube.com/@LangChain) (LangChain) **top signal** · [@cursor_ai](https://www.youtube.com/@cursor_ai) (Cursor) **top signal** · [@GitHub](https://www.youtube.com/@GitHub) (GitHub) **top signal** · [@Sourcegraph](https://www.youtube.com/@Sourcegraph) (Sourcegraph) **top signal** · [@VercelHQ](https://www.youtube.com/@VercelHQ) (Vercel) **top signal** · [@replit](https://www.youtube.com/@replit) (Replit) **top signal** · [@kirodotdev](https://www.youtube.com/@kirodotdev) (Kiro) · [@warpdotdev](https://www.youtube.com/@warpdotdev) (Warp) **top signal** · [@linear](https://www.youtube.com/@linear) (Linear) · [@JetBrainsTV](https://www.youtube.com/@JetBrainsTV) (JetBrains) · [@windsurf](https://www.youtube.com/@windsurf) (Windsurf) · [@poolsideai](https://www.youtube.com/@poolsideai) (Poolside) · [@lovable](https://www.youtube.com/@lovable) (Lovable) · [@Boltdotnew](https://www.youtube.com/@Boltdotnew) (Bolt.new) · [@googlecloudtech](https://www.youtube.com/@googlecloudtech) (Google Cloud) · [@Grok](https://www.youtube.com/@Grok) (xAI; about page links to x.ai) · [@Databricks](https://www.youtube.com/@Databricks) (Databricks) · [@Composio](https://www.youtube.com/@Composio) (Composio)
+[@Sentry-monitoring](https://www.youtube.com/@Sentry-monitoring) (Sentry) **top signal** · [@OpenAI](https://www.youtube.com/@OpenAI) (OpenAI) **top signal** · [@anthropic-ai](https://www.youtube.com/@anthropic-ai) (Anthropic) · [@LangChain](https://www.youtube.com/@LangChain) (LangChain) **top signal** · [@grok_build](https://www.youtube.com/@grok_build) (Grok Build; was @cursor_ai) **top signal** · [@GitHub](https://www.youtube.com/@GitHub) (GitHub) **top signal** · [@Sourcegraph](https://www.youtube.com/@Sourcegraph) (Sourcegraph) **top signal** · [@VercelHQ](https://www.youtube.com/@VercelHQ) (Vercel) **top signal** · [@replit](https://www.youtube.com/@replit) (Replit) **top signal** · [@kirodotdev](https://www.youtube.com/@kirodotdev) (Kiro) · [@warpdotdev](https://www.youtube.com/@warpdotdev) (Warp) **top signal** · [@linear](https://www.youtube.com/@linear) (Linear) · [@JetBrainsTV](https://www.youtube.com/@JetBrainsTV) (JetBrains) · [@windsurf](https://www.youtube.com/@windsurf) (Windsurf) · [@poolsideai](https://www.youtube.com/@poolsideai) (Poolside) · [@lovable](https://www.youtube.com/@lovable) (Lovable) · [@Boltdotnew](https://www.youtube.com/@Boltdotnew) (Bolt.new) · [@googlecloudtech](https://www.youtube.com/@googlecloudtech) (Google Cloud) · [@Grok](https://www.youtube.com/@Grok) (xAI; about page links to x.ai) · [@Databricks](https://www.youtube.com/@Databricks) (Databricks) · [@Composio](https://www.youtube.com/@Composio) (Composio)
 
 ### Open-source builders
 

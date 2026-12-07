@@ -1,6 +1,6 @@
 # Cognition Devin
 
-*Refreshed 2026-11-30*
+*Refreshed 2026-12-07*
 
 ## What they do
 
@@ -21,6 +21,7 @@ Figures below are the ones already written down in this repo. Several are vendor
 - On November 11, 2026, Cognition said the best engineering teams use cloud agents to build, test, and verify end to end, and pointed at Basis, whose agents cut 20-hour accounting tasks to 30 minutes.
 - Devin Apps, announced November 13, 2026, are private, shareable web applications that run on Devin's cloud computer, for internal tools, preview deployments, and extensions to Devin. Walden Yan says they use memory-snapshotting VMs, so a pull-request preview is not limited to the frontend and internal apps are "secure by design."
 - On November 17, 2026, Cognition introduced Devin Bots. A Devin Bot leads a team of agents, from writing firmware to merging thousands of pull requests a week. A November 20 post says Grant Sanderson set up a Devin Bot for Manim, 3Blue1Brown's animation library (96.6k stars, 7,936 forks, 250,000 downloads a month). Scott Wu's framing is that going from an agent doing 98% of the work to 99% is an enormous difference. Ryan Carson says that at Untangle the team shares Bots, they own parts of the app and the engineering process, and "everyone talks to the same Bots."
+- On December 3, 2026, Cognition said daily merged Devin pull requests are up 95% since September, and that run-rate grew from $900 million to over $1.4 billion. The same post says Cognition has raised over $3 billion at a $78 billion valuation ([post](https://x.com/cognition/status/2128555235354292489)). The same day it introduced Devin in AWS Transform: AWS Transform modernizes legacy code, and Devin does the work of getting it running on AWS, with engineers deciding what ships ([post](https://x.com/cognition/status/2128278587392262504)). The December 2 write-up says a session starts from the job chat, Devin reads the transformation report, and a Linux build can pass unit tests without showing whether users can sign in. After a person approves the plan, pull requests against the transformed branch show up as review tasks with the diff, CI, test results, and screenshots or recordings. The orchestrator runs in the customer's account on Amazon Bedrock AgentCore Runtime. Two IAM roles are created, and neither gives Devin AWS credentials. Installations use OIDC, and Secrets Manager holds the Devin API key ([write-up](https://devin.ai/blog/devin-in-aws-transform)).
 - On November 24, 2026, Cognition introduced SWE-2.1, its latest coding model. Like its predecessor, it was trained with pure reinforcement learning on Kimi K3. Cognition reports large gains over SWE-2 across benchmarks. It is free for Devin Pro, Max, and Teams for two weeks. On November 25, Org Charts is one canvas for all Devin Bots, with progress across outcomes and goals and a view of what needs attention. It is live in Devin Bots. Walden Yan wrote, "I guess my bots have reports now."
 
 ## Patterns shown
@@ -28,6 +29,7 @@ Figures below are the ones already written down in this repo. Several are vendor
 - [Verification](../patterns/verification/README.md) — benchmark and merge-rate claims; treat vendor figures as claims
 - [Background agents](../patterns/background-agents/README.md) — cloud VM per task, parallel sandboxes
 - [Orchestration](../patterns/orchestration/README.md) — a Devin Bot leads a team of agents
+- [Governance and safety](../patterns/governance-safety/README.md) — in AWS Transform, Devin gets no AWS credentials; the install uses OIDC
 
 ## Key numbers
 
@@ -41,6 +43,9 @@ Figures below are the ones already written down in this repo. Several are vendor
 | up to 5x / 1.5x | Devin Review 2.0, cheaper and faster PR review | Cognition |
 | 20 hours → 30 minutes | Basis accounting tasks, as Cognition states it | [2026-11-11 post](https://x.com/cognition/status/2120626702246449362) |
 | thousands / week | Top of the range Cognition states for a Devin Bot, from firmware work up to that merge rate | [2026-11-17 post](https://x.com/cognition/status/2122737511684587551) |
+| +95% | Daily merged Devin pull requests since September | [2026-12-03 post](https://x.com/cognition/status/2128555235354292489) |
+| $900M → over $1.4B | Run-rate in that same post | Same |
+| $78 billion | Valuation named with the raise of over $3 billion | Same |
 
 ## Sources
 
@@ -61,3 +66,6 @@ Figures below are the ones already written down in this repo. Several are vendor
 - [SWE-2.1, 2026-11-24](https://x.com/cognition/status/2125305349414523061)
 - [Org Charts, 2026-11-25](https://x.com/cognition/status/2125659035231780966)
 - [Walden Yan on bot reports, 2026-11-24](https://x.com/walden_yan/status/2125358661153497242)
+- [Daily merged pull requests, 2026-12-03](https://x.com/cognition/status/2128555235354292489)
+- [Devin in AWS Transform, 2026-12-03](https://x.com/cognition/status/2128278587392262504)
+- [Devin in AWS Transform write-up, 2026-12-02](https://devin.ai/blog/devin-in-aws-transform)

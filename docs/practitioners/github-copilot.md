@@ -1,6 +1,6 @@
 # GitHub Copilot
 
-*Refreshed 2026-11-23*
+*Refreshed 2026-12-07*
 
 ## What they do
 
@@ -20,6 +20,10 @@ On November 10, 2026, Patrick Nikoletich said the Copilot SDK is used more for n
 
 On November 18, 2026, Julia defined an agent as a model plus a harness: the system prompt, tool exposure and schemas, and the agent loop. The same model in a different harness can produce very different quality. Copilot onboarded 25 new models this quarter. For each one the team onboards it to the Copilot API, tunes the harness, runs offline evals, and dogfoods before launch. Findings go back to the provider, which sometimes returns an updated checkpoint or advice, such as a model being "lazy" about calling a tool. Offline evals run a curated set against Copilot's harness and against competitors, on regression, daily, and weekly competitive cadences. Two public benchmarks are posted at benchmark.github.com. The talk names Terminal Bench 4. The transcript leaves the other name unclear, so it is not recorded here. Online experiments ship to staff before the public and are judged on engagement, including people switching away from a model, task success, latency, and tokens and cost per user. Her conclusions are that the harness is the product and that evaluation never stops.
 
+On December 5, 2026, GitHub pointed at a November 30 post on Copilot code review. At a fixed price, several smaller independent reviewers often beat one reviewer on a stronger model. On ReviewBench, at $3 per pull request, mixing GPT-6.1 Sol and Claude Opus 5.5 raised critical bugs caught from 61.3% to 66.2%. Lite is 4× GPT-5.6 Luna combined by voting. Balanced is 3× GPT-6.1 Sol combined by GPT-6 Astra. Max is 4× GPT-6.1 Sol, 2× Claude Opus 5.5, and 2× GPT-6 Astra, combined by GPT-6.1 Sol. Online experiments used 1.4 million pull requests from September 16 to October 7 for Lite and Balanced, and 30,000 internal reviews from October 2 to 7 for Max. Target cost rises about 6× per tier. Lite and Balanced typically take about four minutes. Max takes about 12 minutes at the median and can take 20 at the 90th percentile ([post](https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/)).
+
+On December 6, GitHub pointed at the November 17 write-up of the Agent Host Protocol. A session started in one client continues in another, across VS Code, the Copilot app, mobile, and the cloud. The protocol does not encode agent behavior. VS Code's host is TypeScript and GitHub's is Rust. Libraries ship in Rust, TypeScript, Kotlin, Swift, .NET, and Go ([post](https://github.blog/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/)).
+
 On November 23, 2026, Peli described GitHub Agentic Workflows. A workflow is markdown for intent, guardrails, and security, compiled into GitHub Actions. The sandbox has zero secrets, filtered egress, and read gating, and the app applies the writes. Reviewers for testing, maintenance, and docs feed a finisher, and then a person decides. On the workflows repository, more than half of pull requests are started by those workflows, and the repository handles thousands of pull requests a month. [Marks & Spencer](./marks-and-spencer.md) runs them through a control plane across about 5,000 repositories. Provation's CTO says lifting a harness into Actions grew to 71 agents, and OpenTelemetry instrumentation cut AI pipeline cost by 90%.
 
 ## Patterns shown
@@ -37,6 +41,10 @@ On November 23, 2026, Peli described GitHub Agentic Workflows. A workflow is mar
 | 7,200 / second | Pushes in that test, with reads at low latency | Same |
 | 25 | New models onboarded to Copilot in a quarter | [2026-11-18 talk](https://www.youtube.com/watch?v=JSC8eVojIWY) |
 | 90% | AI pipeline cost cut Provation reported after OpenTelemetry | [2026-11-23 talk](https://www.youtube.com/watch?v=TYhsC-S-Fx0) |
+| 61.3% → 66.2% | Critical bugs caught on ReviewBench at $3 per pull request, one model versus a mix | [Code review post](https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/) |
+| 1.4 million | Pull requests in the Lite and Balanced online experiments | Same |
+| about 6× | Target cost step from one review tier to the next | Same |
+| about 4 / 12 / 20 minutes | Lite and Balanced typical time, Max median, Max 90th percentile | Same |
 
 ## Sources
 
@@ -49,3 +57,7 @@ On November 23, 2026, Peli described GitHub Agentic Workflows. A workflow is mar
 - [Inside the Microsoft Copilot Harness](https://www.youtube.com/watch?v=STVHfSaSw7o) (2026-11-10)
 - [How we optimize GitHub Copilot for every new model](https://www.youtube.com/watch?v=JSC8eVojIWY) (2026-11-18)
 - [The factory mindset: Agentic workflows in production](https://www.youtube.com/watch?v=TYhsC-S-Fx0) (2026-11-23)
+- [More agents, fewer blind spots, 2026-11-30](https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/)
+- [Code review post, 2026-12-05](https://x.com/github/status/2129279641105883283)
+- [Agent Host Protocol, 2026-11-17](https://github.blog/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/)
+- [Agent Host Protocol post, 2026-12-06](https://x.com/github/status/2129647061729468802)

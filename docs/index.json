@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated": "2026-11-30",
+  "generated": "2026-12-07",
   "docCount": 142,
   "decisionMap": [
     {
@@ -756,7 +756,7 @@
         "https://www.youtube.com/watch?v=-GpxKKgoWWg",
         "https://www.youtube.com/watch?v=TYhsC-S-Fx0"
       ],
-      "lastUpdated": "2026-11-23",
+      "lastUpdated": "2026-12-07",
       "keyNumbers": [],
       "relatedDocs": [
         "agent-safety-cost-control",
@@ -777,7 +777,9 @@
         "factory-ai",
         "opencode",
         "langchain-deep-agents",
-        "marks-and-spencer"
+        "marks-and-spencer",
+        "cognition-devin",
+        "jetbrains-junie"
       ]
     },
     {
@@ -1143,9 +1145,11 @@
       "sources": [
         "https://github.com/tobi/qmd",
         "https://github.com/langchain-ai/deepagents",
-        "https://www.youtube.com/watch?v=m1TbcQjPhNw"
+        "https://www.youtube.com/watch?v=m1TbcQjPhNw",
+        "https://kiro.dev/blog/crew-for-teams/",
+        "https://x.com/kirodotdev/status/2127613708549439792"
       ],
-      "lastUpdated": "2026-11-23",
+      "lastUpdated": "2026-12-07",
       "keyNumbers": [],
       "relatedDocs": [
         "agent-memory-systems",
@@ -1157,7 +1161,8 @@
         "ramp-inspect",
         "magic",
         "zed",
-        "cursor"
+        "cursor",
+        "kiro"
       ]
     },
     {
@@ -1327,7 +1332,7 @@
         "https://www.youtube.com/watch?v=m1TbcQjPhNw",
         "https://www.youtube.com/watch?v=TYhsC-S-Fx0"
       ],
-      "lastUpdated": "2026-11-23",
+      "lastUpdated": "2026-12-07",
       "keyNumbers": [],
       "relatedDocs": [
         "orchestrator",
@@ -1361,7 +1366,8 @@
         "cognition-devin",
         "opencode",
         "github-copilot",
-        "marks-and-spencer"
+        "marks-and-spencer",
+        "jetbrains-junie"
       ]
     },
     {
@@ -1884,7 +1890,7 @@
         "profiles"
       ],
       "sources": [],
-      "lastUpdated": "2026-11-30",
+      "lastUpdated": "2026-12-07",
       "keyNumbers": [],
       "relatedDocs": [
         "harness-engineering",
@@ -1998,22 +2004,29 @@
         "https://x.com/ryancarson/status/2124174540204880154",
         "https://x.com/cognition/status/2125305349414523061",
         "https://x.com/cognition/status/2125659035231780966",
-        "https://x.com/walden_yan/status/2125358661153497242"
+        "https://x.com/walden_yan/status/2125358661153497242",
+        "https://x.com/cognition/status/2128555235354292489",
+        "https://x.com/cognition/status/2128278587392262504",
+        "https://devin.ai/blog/devin-in-aws-transform"
       ],
-      "lastUpdated": "2026-11-30",
+      "lastUpdated": "2026-12-07",
       "keyNumbers": [
         "67% PR merge rate",
         "Devin Fusion 68",
         "Devin Review 2.0 up to 5x cheaper and 1.5x faster",
         "Basis: 20-hour accounting tasks to 30 minutes",
         "Devin Bots: a bot leads agents that merge thousands of PRs a week",
-        "SWE-2.1 free for two weeks on Devin Pro, Max, and Teams"
+        "SWE-2.1 free for two weeks on Devin Pro, Max, and Teams",
+        "daily merged Devin PRs up 95% since September",
+        "run-rate from $900M to over $1.4B",
+        "raised over $3B at a $78B valuation"
       ],
       "relatedDocs": [],
       "patterns": [
         "verification",
         "background-agents",
-        "orchestration"
+        "orchestration",
+        "governance-safety"
       ]
     },
     {
@@ -2086,16 +2099,25 @@
         "https://x.com/hwchase17/status/2123853805276348782",
         "https://www.youtube.com/watch?v=ID6SE3eY3PY",
         "https://www.youtube.com/watch?v=fMA3UavzbLo",
-        "https://www.youtube.com/watch?v=emId9_O2sU8"
+        "https://www.youtube.com/watch?v=emId9_O2sU8",
+        "https://www.youtube.com/watch?v=EoBi4486d24",
+        "https://www.youtube.com/watch?v=lpfenT47boI",
+        "https://www.youtube.com/watch?v=jQdwBmKmsqo",
+        "https://x.com/hwchase17/status/2129260263098679585",
+        "https://x.com/i/article/2129254598766628864",
+        "https://www.youtube.com/watch?v=eCgau90RSq0"
       ],
-      "lastUpdated": "2026-11-30",
+      "lastUpdated": "2026-12-07",
       "keyNumbers": [
         "52.8\u219266.5% Terminal Bench",
         "+13.7pp harness-only",
         "47 GTM graphs",
         "about 46 meetings/week at $170",
         "about 40% cheaper contact enrichment",
-        "3,000+ Content Studio assets"
+        "3,000+ Content Studio assets",
+        "about 100 lines at a time for a large file",
+        "tool results over about 20,000 tokens written to a file",
+        "more than 400 AI use cases in production at Orange"
       ],
       "relatedDocs": [
         "youtube"
@@ -2149,9 +2171,11 @@
         "https://www.youtube.com/watch?v=U1IVZy9FhVQ",
         "https://www.youtube.com/watch?v=b7l_Dhe1h8M",
         "https://developers.openai.com/blog/securing-persistent-agents-like-openclaw-at-openai",
-        "https://x.com/steipete/status/2121058770767982997"
+        "https://x.com/steipete/status/2121058770767982997",
+        "https://x.com/OpenAIDevs/status/2127535412822659537",
+        "https://x.com/thsottiaux/status/2127630384460668973"
       ],
-      "lastUpdated": "2026-11-16",
+      "lastUpdated": "2026-12-07",
       "keyNumbers": [
         "~1M lines, 0 hand-written",
         "3.5 PRs/eng/day",
@@ -2376,16 +2400,20 @@
         "https://vercel.com/blog/death-to-long-lived-static-credentials",
         "https://x.com/cramforce/status/2121646284612501738",
         "https://x.com/cramforce/status/2123926740842213768",
-        "https://www.youtube.com/watch?v=DPqWxjibwuY"
+        "https://www.youtube.com/watch?v=DPqWxjibwuY",
+        "https://x.com/rauchg/status/2129406860239520128",
+        "https://x.com/rauchg/status/2129681590657888542"
       ],
-      "lastUpdated": "2026-11-30",
+      "lastUpdated": "2026-12-07",
       "keyNumbers": [
         "20 worldwide clusters",
         "millions of microVMs per day",
         "Not secure label 2026-11-30 for long-lived Marketplace secrets",
         "delist January 2027 without secure auth",
         "99.6% faster CI that week, not yet landed",
-        "100 subagents on Vercel Sandbox (chapter title)"
+        "100 subagents on Vercel Sandbox (chapter title)",
+        "20,000 core tests",
+        "about 30,000 verifications per release"
       ],
       "relatedDocs": [],
       "patterns": [
@@ -2638,9 +2666,10 @@
       "tags": [],
       "sources": [
         "https://docs.datadoghq.com/bits_ai/bits_code/",
-        "https://www.datadoghq.com/blog/ai/harness-first-agents/"
+        "https://www.datadoghq.com/blog/ai/harness-first-agents/",
+        "https://www.youtube.com/watch?v=Ol7PJwhQUZg"
       ],
-      "lastUpdated": "2026-11-02",
+      "lastUpdated": "2026-12-07",
       "keyNumbers": [
         "87% lower memory (redis-rust)",
         "~93% of peak disk throughput (Helix)"
@@ -2788,9 +2817,12 @@
         "https://x.com/factory/status/2118033889772155121",
         "https://x.com/EnoReyes/status/2118767454721851680",
         "https://x.com/factory/status/2122745039445180478",
-        "https://x.com/factory/status/2123106207997247855"
+        "https://x.com/factory/status/2123106207997247855",
+        "https://x.com/dexhorthy/status/2129689840921006381",
+        "https://x.com/matanSF/status/2129804680884871360",
+        "https://x.com/hwchase17/status/2129260263098679585"
       ],
-      "lastUpdated": "2026-11-23",
+      "lastUpdated": "2026-12-07",
       "keyNumbers": [],
       "relatedDocs": [],
       "patterns": [
@@ -2814,9 +2846,12 @@
         "https://x.com/cursor_ai/status/2116074289053175808",
         "https://cursor.com/blog/security-incident-update",
         "https://x.com/cursor_ai/status/2120295553309565139",
-        "https://www.youtube.com/watch?v=m1TbcQjPhNw"
+        "https://www.youtube.com/watch?v=m1TbcQjPhNw",
+        "https://x.com/leerob/status/2129232421195555192",
+        "https://www.youtube.com/watch?v=Yu6zWJ-xh9E",
+        "https://www.youtube.com/watch?v=UkbI8NI83zg"
       ],
-      "lastUpdated": "2026-11-23",
+      "lastUpdated": "2026-12-07",
       "keyNumbers": [
         "at most 5,000 users reached in the marketplace incident",
         "about 11 hours for the malicious extension",
@@ -2851,13 +2886,21 @@
         "https://www.youtube.com/watch?v=-GpxKKgoWWg",
         "https://www.youtube.com/watch?v=STVHfSaSw7o",
         "https://www.youtube.com/watch?v=JSC8eVojIWY",
-        "https://www.youtube.com/watch?v=TYhsC-S-Fx0"
+        "https://www.youtube.com/watch?v=TYhsC-S-Fx0",
+        "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+        "https://x.com/github/status/2129279641105883283",
+        "https://github.blog/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/",
+        "https://x.com/github/status/2129647061729468802"
       ],
-      "lastUpdated": "2026-11-23",
+      "lastUpdated": "2026-12-07",
       "keyNumbers": [
         "5,000 concurrent agents on one repo",
         "7,200 pushes per second",
-        "25 models onboarded in a quarter"
+        "25 models onboarded in a quarter",
+        "ReviewBench 61.3% to 66.2% critical bugs at $3 per PR",
+        "1.4 million PRs in the Lite and Balanced experiments",
+        "about 6x cost per review tier",
+        "about 4 minutes Lite and Balanced, 12 median and 20 p90 for Max"
       ],
       "relatedDocs": [
         "levi-strauss",
@@ -3025,12 +3068,20 @@
         "https://x.com/karrisaarinen/status/2120928839882936621",
         "https://x.com/linear/status/2120984092699496619",
         "https://x.com/karrisaarinen/status/2125633167545745591",
-        "https://x.com/karrisaarinen/status/2127266538051055896"
+        "https://x.com/karrisaarinen/status/2127266538051055896",
+        "https://x.com/linear/status/2128146464840798290",
+        "https://www.youtube.com/watch?v=oY72PvPbEfc",
+        "https://x.com/karrisaarinen/status/2129481373199343979",
+        "https://x.com/karrisaarinen/status/2129737435324260549"
       ],
-      "lastUpdated": "2026-11-30",
+      "lastUpdated": "2026-12-07",
       "keyNumbers": [
         "about 20 minutes from a Friday decision to production",
-        "about 15 PRs/week, called 10x"
+        "about 15 PRs/week, called 10x",
+        "600 bugs fixed in a matter of weeks at cal.com",
+        "close to 600 issues in triage, then a backlog at zero",
+        "hundreds of tickets a week",
+        "1,000 bugs a week or a month is enough to automate"
       ],
       "relatedDocs": [],
       "patterns": [
@@ -3048,14 +3099,19 @@
       "children": [],
       "tags": [],
       "sources": [
-        "https://kiro.dev/docs"
+        "https://kiro.dev/docs",
+        "https://x.com/kirodotdev/status/2127613708549439792",
+        "https://kiro.dev/blog/crew-for-teams/",
+        "https://www.youtube.com/watch?v=Fd2FaNBUWMU",
+        "https://www.youtube.com/watch?v=dYdiZsKmEOs"
       ],
-      "lastUpdated": "2026-11-02",
+      "lastUpdated": "2026-12-07",
       "keyNumbers": [],
       "relatedDocs": [],
       "patterns": [
         "harness-engineering",
-        "verification"
+        "verification",
+        "memory-knowledge"
       ]
     },
     {
@@ -3077,9 +3133,13 @@
         "https://warp.dev/merge-risk",
         "https://www.youtube.com/watch?v=uPCH2axUpbc",
         "https://x.com/BHolmesDev/status/2125712465015304358",
-        "https://x.com/BHolmesDev/status/2125590337888608532"
+        "https://x.com/BHolmesDev/status/2125590337888608532",
+        "https://x.com/warpdotdev/status/2127817777096384544",
+        "https://www.youtube.com/watch?v=PV7m8p-fsxc",
+        "https://x.com/BHolmesDev/status/2128230520068915221",
+        "https://www.youtube.com/watch?v=V549brOY5ow"
       ],
-      "lastUpdated": "2026-11-30",
+      "lastUpdated": "2026-12-07",
       "keyNumbers": [
         "3x cost for the review loop on Warp's own task"
       ],
@@ -3128,14 +3188,20 @@
       "tags": [],
       "sources": [
         "https://www.jetbrains.com/junie/",
-        "https://x.com/zeddotdev/status/2126335304193970203"
+        "https://x.com/zeddotdev/status/2126335304193970203",
+        "https://www.youtube.com/watch?v=BRfArTPbVJA"
       ],
-      "lastUpdated": "2026-11-30",
-      "keyNumbers": [],
+      "lastUpdated": "2026-12-07",
+      "keyNumbers": [
+        "Eco Mode: 2-3x fewer tokens",
+        "about 80 JetBrains teams use Air Teams automations every day"
+      ],
       "relatedDocs": [],
       "patterns": [
         "harness-engineering",
-        "verification"
+        "verification",
+        "orchestration",
+        "governance-safety"
       ]
     },
     {
@@ -3588,10 +3654,13 @@
       "children": [],
       "tags": [],
       "sources": [
-        "https://www.daytona.io/docs"
+        "https://www.daytona.io/docs",
+        "https://x.com/ivanburazin/status/2129052645000135027"
       ],
-      "lastUpdated": "2026-11-02",
-      "keyNumbers": [],
+      "lastUpdated": "2026-12-07",
+      "keyNumbers": [
+        "20-30x pull requests per engineer"
+      ],
       "relatedDocs": [],
       "patterns": [
         "background-agents"
@@ -3685,10 +3754,19 @@
       "children": [],
       "tags": [],
       "sources": [
-        "https://developers.cloudflare.com/sandbox/"
+        "https://developers.cloudflare.com/sandbox/",
+        "https://www.youtube.com/watch?v=yDoGEqXzR9c",
+        "https://www.cloudflare.com/connect/2026/session/your-ai-agent-is-a-distributed-system",
+        "https://www.youtube.com/watch?v=KdOr3vm_oaM",
+        "https://www.cloudflare.com/connect/2026/session/how-figma-runs-ai-generated-code-on-cloudflare/"
       ],
-      "lastUpdated": "2026-11-02",
-      "keyNumbers": [],
+      "lastUpdated": "2026-12-07",
+      "keyNumbers": [
+        "a timeout killed a customer run approaching two hours",
+        "Cloudflare API 1.17 million tokens, 1,000 via code mode",
+        "tens of thousands of sandboxes across 15 or 20 AI workloads",
+        "p99 provision 5-12 seconds, then under a second from the warm pool"
+      ],
       "relatedDocs": [],
       "patterns": [
         "background-agents"
@@ -3795,9 +3873,10 @@
       "children": [],
       "tags": [],
       "sources": [
-        "https://www.swebench.com"
+        "https://www.swebench.com",
+        "https://x.com/OfirPress/status/2128595934590435602"
       ],
-      "lastUpdated": "2026-11-02",
+      "lastUpdated": "2026-12-07",
       "keyNumbers": [],
       "relatedDocs": [],
       "patterns": [
@@ -4095,7 +4174,7 @@
         "youtube"
       ],
       "sources": [],
-      "lastUpdated": "2026-11-30",
+      "lastUpdated": "2026-12-07",
       "keyNumbers": [],
       "relatedDocs": [
         "x-insights",
@@ -4203,9 +4282,34 @@
         "https://x.com/zeddotdev/status/2126335304193970203",
         "https://x.com/karrisaarinen/status/2125633167545745591",
         "https://x.com/karrisaarinen/status/2127266538051055896",
-        "https://x.com/greptile/status/2127440017949917598"
+        "https://x.com/greptile/status/2127440017949917598",
+        "https://x.com/warpdotdev/status/2127817777096384544",
+        "https://x.com/BHolmesDev/status/2128230520068915221",
+        "https://x.com/linear/status/2128146464840798290",
+        "https://x.com/karrisaarinen/status/2129481373199343979",
+        "https://x.com/karrisaarinen/status/2129737435324260549",
+        "https://x.com/leerob/status/2129232421195555192",
+        "https://x.com/hwchase17/status/2129260263098679585",
+        "https://x.com/i/article/2129254598766628864",
+        "https://x.com/rauchg/status/2129406860239520128",
+        "https://x.com/rauchg/status/2129681590657888542",
+        "https://x.com/ivanburazin/status/2129052645000135027",
+        "https://x.com/github/status/2129279641105883283",
+        "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+        "https://x.com/github/status/2129647061729468802",
+        "https://github.blog/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/",
+        "https://x.com/kirodotdev/status/2127613708549439792",
+        "https://kiro.dev/blog/crew-for-teams/",
+        "https://x.com/dexhorthy/status/2129689840921006381",
+        "https://x.com/matanSF/status/2129804680884871360",
+        "https://x.com/OpenAIDevs/status/2127535412822659537",
+        "https://x.com/thsottiaux/status/2127630384460668973",
+        "https://x.com/cognition/status/2128555235354292489",
+        "https://x.com/cognition/status/2128278587392262504",
+        "https://devin.ai/blog/devin-in-aws-transform",
+        "https://x.com/OfirPress/status/2128595934590435602"
       ],
-      "lastUpdated": "2026-11-30",
+      "lastUpdated": "2026-12-07",
       "keyNumbers": [
         "Devin Fusion 68 on Coding Agent Index",
         "71% saved 20+ hours (Utah Claude Code pilot)",
@@ -4299,9 +4403,30 @@
         "https://www.youtube.com/watch?v=ID6SE3eY3PY",
         "https://www.youtube.com/watch?v=fMA3UavzbLo",
         "https://www.youtube.com/watch?v=emId9_O2sU8",
-        "https://www.youtube.com/watch?v=DPqWxjibwuY"
+        "https://www.youtube.com/watch?v=DPqWxjibwuY",
+        "https://www.youtube.com/watch?v=PV7m8p-fsxc",
+        "https://www.youtube.com/watch?v=V549brOY5ow",
+        "https://www.youtube.com/watch?v=EoBi4486d24",
+        "https://www.youtube.com/watch?v=lpfenT47boI",
+        "https://www.youtube.com/watch?v=jQdwBmKmsqo",
+        "https://www.youtube.com/watch?v=eCgau90RSq0",
+        "https://www.youtube.com/watch?v=Yu6zWJ-xh9E",
+        "https://www.youtube.com/watch?v=UkbI8NI83zg",
+        "https://www.youtube.com/watch?v=oY72PvPbEfc",
+        "https://www.youtube.com/watch?v=dYdiZsKmEOs",
+        "https://www.youtube.com/watch?v=Fd2FaNBUWMU",
+        "https://www.youtube.com/watch?v=__wCl1C8ZYs",
+        "https://www.youtube.com/watch?v=yWZFXxyJ8NI",
+        "https://www.youtube.com/watch?v=BRfArTPbVJA",
+        "https://www.youtube.com/watch?v=yDoGEqXzR9c",
+        "https://www.cloudflare.com/connect/2026/session/your-ai-agent-is-a-distributed-system",
+        "https://www.youtube.com/watch?v=KdOr3vm_oaM",
+        "https://www.cloudflare.com/connect/2026/session/how-figma-runs-ai-generated-code-on-cloudflare/",
+        "https://www.youtube.com/watch?v=5F23RcxICrs",
+        "https://www.cloudflare.com/connect/2026/session/giving-an-agent-10-000-tools-with-code-mode",
+        "https://www.youtube.com/watch?v=Ol7PJwhQUZg"
       ],
-      "lastUpdated": "2026-11-30",
+      "lastUpdated": "2026-12-07",
       "keyNumbers": [
         "JPMC: months to minutes",
         "OpenAI CI agent >1,000 hours",

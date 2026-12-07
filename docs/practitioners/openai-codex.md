@@ -1,6 +1,6 @@
 # OpenAI Codex
 
-*Refreshed 2026-11-16*
+*Refreshed 2026-12-07*
 
 ## What they do
 
@@ -20,6 +20,7 @@ Symphony is the orchestrator beside the agent: an Elixir/BEAM service that polls
 - On November 3, 2026, OpenAI described Pando, a new Git backend for its monorepo, built to handle more pushes and fetches without changing how engineers and agents use Git. It cut push latency by about 80% and serves nearly a petabyte of Git data a day.
 - The [November 11, 2026 DevDay talk](https://www.youtube.com/watch?v=U1IVZy9FhVQ) describes a Codex agent that watched CI for six weeks and more than 1,000 hours, from a prompt of about 200 words. After about four days the main thread handed slow debugging to sub-agents. The talk reports more than 100 pull requests a week, more than 1,000 commits, more than 600 Slack messages, more than 213 fixes the agent merged itself, just under half a million tool calls, and more than 5,800 sub-agent sessions. Cost was about $32 an hour, then about $16 an hour on a later model. When the agent was unsure about deleting a test, it started another agent to review that change first.
 - The same day's [Agents API talk](https://www.youtube.com/watch?v=b7l_Dhe1h8M) presents the Codex harness as a service: the caller sets tools, data, instructions, and the environment (OpenAI's sandbox or their own), and OpenAI runs the harness, including compaction and resume when a server is replaced. A demo caps concurrent sub-agents and leaves the confirming action to a person.
+- On November 30, 2026, OpenAI said Codex can use a browser and a desktop in Codex Cloud to build and test features or reproduce bugs, through a private preview link or SSH. A session can start with no repo, or with a GitHub or GitLab repo ([post](https://x.com/OpenAIDevs/status/2127535412822659537)). The next day Thibault Sottiaux wrote that teams who spend five minutes setting up Codex Cloud seem quite a bit more productive than teams developing locally ([post](https://x.com/thsottiaux/status/2127630384460668973)).
 - On November 13, 2026, OpenAI described how it runs persistent OpenClaw agents, over 500 of them, including agents that open pull requests from product feedback. The trusted gateway is separate from the untrusted harness. Secrets stay behind a credential broker. A second agent auto-reviews every action. Each agent has its own identity and inference credential. Turn logs are limited to a small security group.
 
 ## Patterns shown
@@ -58,3 +59,5 @@ Symphony is the orchestrator beside the agent: an Elixir/BEAM service that polls
 - [Harness-as-a-Service](https://www.youtube.com/watch?v=b7l_Dhe1h8M) (2026-11-11)
 - [Securing persistent agents like OpenClaw](https://developers.openai.com/blog/securing-persistent-agents-like-openclaw-at-openai)
 - [Persistent agents, 2026-11-13](https://x.com/steipete/status/2121058770767982997)
+- [Browser and desktop in Codex Cloud, 2026-11-30](https://x.com/OpenAIDevs/status/2127535412822659537)
+- [Codex Cloud, 2026-12-01](https://x.com/thsottiaux/status/2127630384460668973)

@@ -1,5 +1,7 @@
 # Governance and Safety
 
+*Refreshed 2026-12-07*
+
 Parent hub for keeping agent throughput inside limits: budgets, kill switches, approval gates, blast radius, and the review tools that sit on the pull request.
 
 Speed without a cap shows up as spend, as review debt, or as a change the tests did not describe. Governance here is mechanical: a budget the run cannot exceed, a timeout, a tool allowlist, and a human gate where the risk tier requires one.
@@ -28,6 +30,8 @@ Related project note: [Software Factory operations (archived snapshot as of 2026
 - [OpenCode](../../practitioners/opencode.md)
 - [LangChain Deep Agents](../../practitioners/langchain-deep-agents.md)
 - [Marks & Spencer](../../practitioners/marks-and-spencer.md)
+- [Cognition Devin](../../practitioners/cognition-devin.md)
+- [JetBrains Junie](../../practitioners/jetbrains-junie.md)
 
 ## Sources
 

@@ -4,7 +4,7 @@
   <img src="docs/assets/banner.svg" alt="Software Factory: field guide to agentic software factories" width="100%">
 </p>
 
-[![Updated 2026-11-30](https://img.shields.io/badge/updated-2026--11--30-3f3f46)](docs/index.json) [![141 docs](https://img.shields.io/badge/docs-141-3f3f46)](docs/index.json) [![Weekly updates](https://img.shields.io/badge/updates-weekly-3f3f46)](docs/signals/x-insights.md)
+[![Updated 2026-12-07](https://img.shields.io/badge/updated-2026--12--07-3f3f46)](docs/index.json) [![141 docs](https://img.shields.io/badge/docs-141-3f3f46)](docs/index.json) [![Weekly updates](https://img.shields.io/badge/updates-weekly-3f3f46)](docs/signals/x-insights.md)
 
 A research corpus on agent-native software delivery: how teams wire coding agents, what they verify before merge, and which topologies show up in production. Pattern hubs hold the mechanisms. Practitioner profiles hold the cited team record. Dated surveys are archived snapshots; [landscape](docs/landscape/README.md) is the current state of play. Agents parse [`docs/index.json`](docs/index.json).
 

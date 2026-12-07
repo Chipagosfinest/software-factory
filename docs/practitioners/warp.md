@@ -1,6 +1,6 @@
 # Warp
 
-*Refreshed 2026-11-30*
+*Refreshed 2026-12-07*
 
 ## What they do
 
@@ -21,6 +21,8 @@ On November 5, 2026, Warp named three review levers: adversarial review before a
 The [November 12, 2026 walkthrough](https://www.youtube.com/watch?v=uPCH2axUpbc) says the same thing about auto-merge. Review runs in a separate context window, findings stay inside the pipeline, and the loop is capped at about three to five rounds, with a way to stop and ask a person. On Warp's own task, adding that loop cost 3x and raised accuracy, so the factory lets the agent skip it when the change looks low risk. The merge-risk checklist is alignment with the request, blast radius and sensitive paths, whether the change was verified, rollback cost, and how an incident would be detected. Computer use runs in a sandbox the team controls, and the recording is what the reviewer sees.
 
 On November 25, 2026, Ben Holmes posted [Warp Learn](https://x.com/BHolmesDev/status/2125712465015304358), a free hands-on course on building a software factory, from fundamentals and a first automation through a full factory with specs, verification, and risk assessment. The same day he wrote that a factory needs a shared setup both agents and the engineering team can access: a centralized system in the cloud or on one's own compute, instead of a local setup. Humans and agents should be able to configure the agent's runtime environment, its access levels, and the pipeline of steps, and that pipeline includes points that require a person. The post shows Warp's pipeline with those gates ([shared setup](https://x.com/BHolmesDev/status/2125590337888608532)).
+
+On December 1, 2026, Warp introduced [Factory Blueprints](https://x.com/warpdotdev/status/2127817777096384544): the factory is code, with stages, transitions, and human gates, live diagrams, and self-improvement flows. A [walkthrough](https://www.youtube.com/watch?v=PV7m8p-fsxc) the same day says the person sets the stages, the worker for each stage, and the gates, and agents decide how work moves. On December 2, Holmes described the team's `factory.yaml`. Stages are research, triage, design exploration, spec, implementation, security-check, and code review. Research uses a lightweight Luna-series model in a read-only worker and returns a short report. Code changes stay in one task-worker context window. A start stage routes mocks to design exploration, plans to spec, trivial work to implement, pull-request review to review, and ambiguous scope to triage. Review is the default, and the agent can skip it for changes whose effect is obvious, such as copy, flags, or config. Holmes says their benchmarking found the quality gain on those changes was marginal next to the token cost. A security-check runs on security-sensitive diffs and can escalate to a person. Implementation includes computer-use UI verification as a default subagent. A second QA graph runs on a cron against the frontend ([post](https://x.com/BHolmesDev/status/2128230520068915221)). A December 4 webinar, summarized from its description and chapters, walks three verification levels for agents: property-based tests with fast-check, TLA+ sequence checking, and proof-backed code with Bend and Lean ([video](https://www.youtube.com/watch?v=V549brOY5ow)).
 
 ## Patterns shown
 
@@ -48,3 +50,7 @@ On November 25, 2026, Ben Holmes posted [Warp Learn](https://x.com/BHolmesDev/st
 - [How to fix the code review bottleneck](https://www.youtube.com/watch?v=uPCH2axUpbc) (2026-11-12)
 - [Warp Learn, 2026-11-25](https://x.com/BHolmesDev/status/2125712465015304358)
 - [Shared setup with human gates, 2026-11-25](https://x.com/BHolmesDev/status/2125590337888608532)
+- [Factory Blueprints, 2026-12-01](https://x.com/warpdotdev/status/2127817777096384544)
+- [How to define software factories as code](https://www.youtube.com/watch?v=PV7m8p-fsxc) (2026-12-01)
+- [factory.yaml, 2026-12-02](https://x.com/BHolmesDev/status/2128230520068915221)
+- [Formal verification for coding agents](https://www.youtube.com/watch?v=V549brOY5ow) (2026-12-04)

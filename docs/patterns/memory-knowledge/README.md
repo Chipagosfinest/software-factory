@@ -1,6 +1,6 @@
 # Memory and Knowledge
 
-*Refreshed 2026-11-23*
+*Refreshed 2026-12-07*
 
 Parent hub for state that outlives a single prompt: memory systems, hybrid search over notes, markdown knowledge stores, and compaction when a multi-agent trace no longer fits the window.
 
@@ -20,6 +20,7 @@ Stuffing the repo into context is the failure mode. These notes cover progressiv
 - [Magic](../../practitioners/magic.md)
 - [Zed](../../practitioners/zed.md)
 - [Cursor](../../practitioners/cursor.md)
+- [Kiro](../../practitioners/kiro.md)
 
 ## Sources
 

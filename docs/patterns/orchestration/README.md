@@ -1,6 +1,6 @@
 # Orchestration
 
-*Refreshed 2026-11-23*
+*Refreshed 2026-12-07*
 
 Parent hub for how many agents share work: state machines, worktrees, org charts, plugin fleets, and the topologies in Potent Combos. A single agent loop is a harness concern. Orchestration starts when more than one run must be scheduled, locked, budgeted, or resumed.
 
@@ -43,6 +43,7 @@ Warp's factory line is an ordered set of steps on one shared agent: triage, a pl
 - [OpenCode](../../practitioners/opencode.md)
 - [GitHub Copilot](../../practitioners/github-copilot.md)
 - [Marks & Spencer](../../practitioners/marks-and-spencer.md)
+- [JetBrains Junie](../../practitioners/jetbrains-junie.md)
 
 ## Sources
 
